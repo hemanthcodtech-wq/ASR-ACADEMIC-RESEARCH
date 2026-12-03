@@ -58,7 +58,6 @@ function MainLayout() {
 
   return (
     <div className="flex flex-col min-h-screen">
-      <TickerNotice />
       {!isPortalPage && <Header />}
       <main className="flex-grow">
         <PageTransition>

@@ -11,6 +11,7 @@ import {
   Globe,
   Sparkles,
   ArrowRight,
+  ArrowUpRight,
   Headphones,
   CheckCircle2,
   Calendar
@@ -350,198 +351,165 @@ const Contact = () => {
 
           <div className="regional-offices-grid">
             {/* 1. Head Office: Vijayapur */}
-            <div className="regional-office-card head-office-featured">
-              <div className="office-top-bar">
-                <span className="badge-office-type head-badge">HEAD OFFICE</span>
-                <span className="office-state-tag">Karnataka</span>
+            <div className="branch-city-card head-office-border">
+              <div className="branch-city-image-wrap">
+                <img 
+                  src="https://images.unsplash.com/photo-1596176530529-78163a4f7af2?auto=format&fit=crop&w=800&q=80" 
+                  alt="Vijayapur Head Office" 
+                  className="branch-city-img"
+                  loading="lazy"
+                />
+                <div className="branch-city-gradient-overlay" />
+                <span className="branch-city-flag-pill" title="India">🇮🇳</span>
+                <span className="branch-city-region-badge badge-gold">HEADQUARTERS</span>
               </div>
-              <h3 className="office-city-title">Vijayapur (Karnataka)</h3>
-              
-              <div className="office-info-list">
-                <div className="office-info-row address-row">
-                  <div className="office-icon-bubble">
-                    <MapPin size={17} />
+              <div className="branch-city-meta-body">
+                <div className="branch-city-title-row">
+                  <div className="branch-city-name-box">
+                    <span className="branch-city-live-dot" />
+                    <h3 className="branch-city-name">Vijayapur</h3>
                   </div>
-                  <span className="office-text">
-                    #01, Kumathe Complex, TQ: Babaleshwar, Dist: Vijayapur, Kumathe, Karnataka – 586113
-                  </span>
+                  <ArrowUpRight size={18} className="branch-city-arrow-icon" />
                 </div>
-
-                <div className="office-info-row">
-                  <div className="office-icon-bubble">
-                    <Mail size={16} />
-                  </div>
-                  <a href="mailto:support@asracademicresearch.com" className="office-link">
-                    support@asracademicresearch.com
+                <span className="branch-city-state-text">Karnataka, India</span>
+                <p className="branch-city-address-snippet">
+                  #01, Kumathe Complex, TQ: Babaleshwar, Dist: Vijayapur, Karnataka – 586113
+                </p>
+                <div className="branch-city-action-row">
+                  <a href="tel:+919515207724" className="branch-city-phone-link">+91 9515207724</a>
+                  <a 
+                    href="https://wa.me/919515207724?text=Hello%20ASR%20Vijayapur%20Head%20Office" 
+                    target="_blank" 
+                    rel="noopener noreferrer" 
+                    className="branch-city-phone-link"
+                    style={{ color: '#22c55e', fontWeight: 800 }}
+                  >
+                    Connect WhatsApp ↗
                   </a>
                 </div>
-
-                <div className="office-info-row">
-                  <div className="office-icon-bubble">
-                    <Phone size={16} />
-                  </div>
-                  <a href="tel:+919515207724" className="office-link highlight-phone">
-                    +91 9515207724
-                  </a>
-                </div>
-              </div>
-
-              <div className="office-card-footer-cta">
-                <a 
-                  href="https://wa.me/919515207724?text=Hello%20ASR%20Vijayapur%20Head%20Office" 
-                  target="_blank" 
-                  rel="noopener noreferrer" 
-                  className="btn-office-whatsapp"
-                >
-                  <MessageCircle size={15} /> Quick Connect
-                </a>
               </div>
             </div>
 
             {/* 2. Branch Office: Bengaluru */}
-            <div className="regional-office-card">
-              <div className="office-top-bar">
-                <span className="badge-office-type">BRANCH OFFICE</span>
-                <span className="office-state-tag">Karnataka</span>
+            <div className="branch-city-card">
+              <div className="branch-city-image-wrap">
+                <img 
+                  src="https://images.unsplash.com/photo-1596176530529-78163a4f7af2?auto=format&fit=crop&w=800&q=80" 
+                  alt="Bengaluru Branch Office" 
+                  className="branch-city-img"
+                  style={{ filter: 'hue-rotate(210deg)' }}
+                  loading="lazy"
+                />
+                <div className="branch-city-gradient-overlay" />
+                <span className="branch-city-flag-pill" title="India">🇮🇳</span>
+                <span className="branch-city-region-badge">KARNATAKA</span>
               </div>
-              <h3 className="office-city-title">Bengaluru (Karnataka)</h3>
-              
-              <div className="office-info-list">
-                <div className="office-info-row address-row">
-                  <div className="office-icon-bubble">
-                    <MapPin size={17} />
+              <div className="branch-city-meta-body">
+                <div className="branch-city-title-row">
+                  <div className="branch-city-name-box">
+                    <span className="branch-city-live-dot" />
+                    <h3 className="branch-city-name">Bengaluru</h3>
                   </div>
-                  <span className="office-text">
-                    No. 12, 4th Cross, Near Alada Mara Bus Stop, Nagarbhavi Stage 2, Bengaluru, Karnataka – 560072
-                  </span>
+                  <ArrowUpRight size={18} className="branch-city-arrow-icon" />
                 </div>
-
-                <div className="office-info-row">
-                  <div className="office-icon-bubble">
-                    <Mail size={16} />
-                  </div>
-                  <a href="mailto:support@asracademicresearch.com" className="office-link">
-                    support@asracademicresearch.com
+                <span className="branch-city-state-text">Karnataka, India</span>
+                <p className="branch-city-address-snippet">
+                  No. 12, 4th Cross, Near Alada Mara Bus Stop, Nagarbhavi Stage 2, Bengaluru – 560072
+                </p>
+                <div className="branch-city-action-row">
+                  <a href="tel:+919515207724" className="branch-city-phone-link">+91 9515207724</a>
+                  <a 
+                    href="https://wa.me/919515207724?text=Hello%20ASR%20Bengaluru%20Branch" 
+                    target="_blank" 
+                    rel="noopener noreferrer" 
+                    className="branch-city-phone-link"
+                    style={{ color: '#22c55e', fontWeight: 800 }}
+                  >
+                    Connect WhatsApp ↗
                   </a>
                 </div>
-
-                <div className="office-info-row">
-                  <div className="office-icon-bubble">
-                    <Phone size={16} />
-                  </div>
-                  <a href="tel:+919515207724" className="office-link highlight-phone">
-                    +91 9515207724
-                  </a>
-                </div>
-              </div>
-
-              <div className="office-card-footer-cta">
-                <a 
-                  href="https://wa.me/919515207724?text=Hello%20ASR%20Bengaluru%20Branch" 
-                  target="_blank" 
-                  rel="noopener noreferrer" 
-                  className="btn-office-whatsapp"
-                >
-                  <MessageCircle size={15} /> Quick Connect
-                </a>
               </div>
             </div>
 
             {/* 3. Branch Office: Rajahmundry */}
-            <div className="regional-office-card">
-              <div className="office-top-bar">
-                <span className="badge-office-type">BRANCH OFFICE</span>
-                <span className="office-state-tag">Andhra Pradesh</span>
+            <div className="branch-city-card">
+              <div className="branch-city-image-wrap">
+                <img 
+                  src="https://images.unsplash.com/photo-1596176530529-78163a4f7af2?auto=format&fit=crop&w=800&q=80" 
+                  alt="Rajahmundry Branch Office" 
+                  className="branch-city-img"
+                  style={{ filter: 'hue-rotate(140deg)' }}
+                  loading="lazy"
+                />
+                <div className="branch-city-gradient-overlay" />
+                <span className="branch-city-flag-pill" title="India">🇮🇳</span>
+                <span className="branch-city-region-badge badge-emerald">ANDHRA PRADESH</span>
               </div>
-              <h3 className="office-city-title">Rajahmundry (Andhra Pradesh)</h3>
-              
-              <div className="office-info-list">
-                <div className="office-info-row address-row">
-                  <div className="office-icon-bubble">
-                    <MapPin size={17} />
+              <div className="branch-city-meta-body">
+                <div className="branch-city-title-row">
+                  <div className="branch-city-name-box">
+                    <span className="branch-city-live-dot" />
+                    <h3 className="branch-city-name">Rajahmundry</h3>
                   </div>
-                  <span className="office-text">
-                    No. 27, 4/1, Near Surya Global School, Municipal Shopping Complex, Kambal Tank, T. Nagar, Rajahmundry, Andhra Pradesh – 533101
-                  </span>
+                  <ArrowUpRight size={18} className="branch-city-arrow-icon" />
                 </div>
-
-                <div className="office-info-row">
-                  <div className="office-icon-bubble">
-                    <Mail size={16} />
-                  </div>
-                  <a href="mailto:support@asracademicresearch.com" className="office-link">
-                    support@asracademicresearch.com
+                <span className="branch-city-state-text">Andhra Pradesh, India</span>
+                <p className="branch-city-address-snippet">
+                  No. 27, 4/1, Near Surya Global School, Municipal Shopping Complex, Kambal Tank, Rajahmundry – 533101
+                </p>
+                <div className="branch-city-action-row">
+                  <a href="tel:+919515207724" className="branch-city-phone-link">+91 9515207724</a>
+                  <a 
+                    href="https://wa.me/919515207724?text=Hello%20ASR%20Rajahmundry%20Branch" 
+                    target="_blank" 
+                    rel="noopener noreferrer" 
+                    className="branch-city-phone-link"
+                    style={{ color: '#22c55e', fontWeight: 800 }}
+                  >
+                    Connect WhatsApp ↗
                   </a>
                 </div>
-
-                <div className="office-info-row">
-                  <div className="office-icon-bubble">
-                    <Phone size={16} />
-                  </div>
-                  <a href="tel:+919515207724" className="office-link highlight-phone">
-                    +91 9515207724
-                  </a>
-                </div>
-              </div>
-
-              <div className="office-card-footer-cta">
-                <a 
-                  href="https://wa.me/919515207724?text=Hello%20ASR%20Rajahmundry%20Branch" 
-                  target="_blank" 
-                  rel="noopener noreferrer" 
-                  className="btn-office-whatsapp"
-                >
-                  <MessageCircle size={15} /> Quick Connect
-                </a>
               </div>
             </div>
 
             {/* 4. Branch Office: Madurai */}
-            <div className="regional-office-card">
-              <div className="office-top-bar">
-                <span className="badge-office-type">BRANCH OFFICE</span>
-                <span className="office-state-tag">Tamil Nadu</span>
+            <div className="branch-city-card">
+              <div className="branch-city-image-wrap">
+                <img 
+                  src="https://images.unsplash.com/photo-1596176530529-78163a4f7af2?auto=format&fit=crop&w=800&q=80" 
+                  alt="Madurai Branch Office" 
+                  className="branch-city-img"
+                  style={{ filter: 'hue-rotate(270deg)' }}
+                  loading="lazy"
+                />
+                <div className="branch-city-gradient-overlay" />
+                <span className="branch-city-flag-pill" title="India">🇮🇳</span>
+                <span className="branch-city-region-badge badge-purple">TAMIL NADU</span>
               </div>
-              <h3 className="office-city-title">Madurai (Tamil Nadu)</h3>
-              
-              <div className="office-info-list">
-                <div className="office-info-row address-row">
-                  <div className="office-icon-bubble">
-                    <MapPin size={17} />
+              <div className="branch-city-meta-body">
+                <div className="branch-city-title-row">
+                  <div className="branch-city-name-box">
+                    <span className="branch-city-live-dot" />
+                    <h3 className="branch-city-name">Madurai</h3>
                   </div>
-                  <span className="office-text">
-                    249, MRN Complex, Kochi - Madurai Road, Near Sulthan Hotel, Madurai Main, Madurai, Tamil Nadu – 625001
-                  </span>
+                  <ArrowUpRight size={18} className="branch-city-arrow-icon" />
                 </div>
-
-                <div className="office-info-row">
-                  <div className="office-icon-bubble">
-                    <Mail size={16} />
-                  </div>
-                  <a href="mailto:support@asracademicresearch.com" className="office-link">
-                    support@asracademicresearch.com
+                <span className="branch-city-state-text">Tamil Nadu, India</span>
+                <p className="branch-city-address-snippet">
+                  249, MRN Complex, Kochi - Madurai Road, Near Sulthan Hotel, Madurai Main, Madurai – 625001
+                </p>
+                <div className="branch-city-action-row">
+                  <a href="tel:+919515207724" className="branch-city-phone-link">+91 9515207724</a>
+                  <a 
+                    href="https://wa.me/919515207724?text=Hello%20ASR%20Madurai%20Branch" 
+                    target="_blank" 
+                    rel="noopener noreferrer" 
+                    className="branch-city-phone-link"
+                    style={{ color: '#22c55e', fontWeight: 800 }}
+                  >
+                    Connect WhatsApp ↗
                   </a>
                 </div>
-
-                <div className="office-info-row">
-                  <div className="office-icon-bubble">
-                    <Phone size={16} />
-                  </div>
-                  <a href="tel:+919515207724" className="office-link highlight-phone">
-                    +91 9515207724
-                  </a>
-                </div>
-              </div>
-
-              <div className="office-card-footer-cta">
-                <a 
-                  href="https://wa.me/919515207724?text=Hello%20ASR%20Madurai%20Branch" 
-                  target="_blank" 
-                  rel="noopener noreferrer" 
-                  className="btn-office-whatsapp"
-                >
-                  <MessageCircle size={15} /> Quick Connect
-                </a>
               </div>
             </div>
           </div>

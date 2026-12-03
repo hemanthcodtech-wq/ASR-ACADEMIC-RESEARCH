@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { Link, useLocation, useNavigate } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
+import TickerNotice from '../components/TickerNotice';
 import {
   FileText,
   Download,
@@ -56,6 +57,9 @@ const PortalLayout = ({ children, activeNav, title, subtitle }) => {
 
   return (
     <div className="portal-master-container">
+      {/* Rolling Notice Ticker for Logged-In Verified Authors */}
+      <TickerNotice />
+
       {/* Portal Top Bar */}
       <header className="portal-top-bar" style={{ backdropFilter: 'blur(10px)' }}>
         <div className="portal-top-bar-inner">

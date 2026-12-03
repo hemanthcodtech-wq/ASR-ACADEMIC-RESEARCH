@@ -33,7 +33,7 @@ if (isEmailConfigured) {
  * @param {string} authorName 
  */
 const sendOtpEmail = async (toEmail, otpCode, authorName = 'Author') => {
-  const subject = `Your ASR Portal Security Passcode: ${otpCode}`;
+  const subject = `Your ASR ManuTrack Portal Security Passcode: ${otpCode}`;
 
   const htmlContent = `
     <!DOCTYPE html>
@@ -59,12 +59,12 @@ const sendOtpEmail = async (toEmail, otpCode, authorName = 'Author') => {
     <body>
       <div class="container">
         <div class="header">
-          <div class="brand-badge">ASR AUTHOR TRACKING PORTAL</div>
+          <div class="brand-badge">ASR MANUTRACK PORTAL</div>
           <h1 class="title">Security Verification Code</h1>
         </div>
         <div class="body">
           <p class="greeting">Dear ${authorName},</p>
-          <p class="lead">We received a request to access your manuscripts and author dashboard on the <strong>ASR Academic Research Solutions Portal</strong>. Use the following 6-digit One-Time Passcode (OTP) to complete your 2FA authentication:</p>
+          <p class="lead">We received a request to access your manuscripts and author dashboard on the <strong>ASR ManuTrack Portal</strong>. Use the following 6-digit One-Time Passcode (OTP) to complete your 2FA authentication:</p>
           
           <div class="code-box">
             <div class="code-value">${otpCode}</div>

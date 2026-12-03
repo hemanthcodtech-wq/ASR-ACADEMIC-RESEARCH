@@ -2,8 +2,12 @@
  * InvoicePDF — opens a styled print window and triggers Save-as-PDF.
  * No external dependencies; uses window.print() with a dedicated print stylesheet.
  */
+import logoImg from '../assets/logo.png';
 
 export function generateInvoicePDF({ paper, payment, author }) {
+  const logoSrc = logoImg.startsWith('data:') || logoImg.startsWith('http')
+    ? logoImg
+    : new URL(logoImg, window.location.origin).href;
   const fmt = (n) => `₹${Number(n).toLocaleString('en-IN', { minimumFractionDigits: 2 })}`;
 
   const invoiceNo   = payment?.invoice_number || payment?.invoiceId || 'INV-ASR-0000';
@@ -85,7 +89,7 @@ export function generateInvoicePDF({ paper, payment, author }) {
 <style>
   @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap');
 
-  *{margin:0;padding:0;box-sizing:border-box}
+  *{margin:0;padding:0;box-sizing:border-box;-webkit-print-color-adjust:exact;print-color-adjust:exact}
   body{font-family:'Inter',sans-serif;background:#f1f5f9;color:#1e293b;font-size:13px;line-height:1.5}
 
   .page{
@@ -110,9 +114,9 @@ export function generateInvoicePDF({ paper, payment, author }) {
     background:rgba(255,255,255,0.12);border:1px solid rgba(255,255,255,0.25);
     padding:3px 10px;border-radius:20px;font-size:10px;font-weight:700;letter-spacing:0.5px;color:#bfdbfe
   }
-  .inv-meta{text-align:right}
+  .inv-meta{text-align:right;flex-shrink:0}
   .inv-meta .inv-label{font-size:11px;color:#93c5fd;font-weight:600;letter-spacing:1px;text-transform:uppercase}
-  .inv-meta .inv-number{font-size:26px;font-weight:900;letter-spacing:-0.5px;margin:4px 0}
+  .inv-meta .inv-number{font-size:22px;font-weight:900;letter-spacing:-0.5px;margin:4px 0;white-space:nowrap}
   .inv-meta .status-badge{
     display:inline-block;padding:4px 14px;border-radius:20px;font-size:11px;font-weight:800;
     background:${statusColor};color:#fff;letter-spacing:0.5px
@@ -217,8 +221,10 @@ export function generateInvoicePDF({ paper, payment, author }) {
   }
 
   @media print{
-    body{background:#fff}
+    body{background:#fff;-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}
     .page{margin:0;border-radius:0;box-shadow:none;width:100%}
+    .inv-header{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}
+    .status-badge{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}
     .no-print{display:none!important}
     .watermark-paid{color:rgba(34,197,94,0.04)}
   }
@@ -241,7 +247,7 @@ export function generateInvoicePDF({ paper, payment, author }) {
 
   <div class="inv-header">
     <div class="logo-wrap">
-      <img src="/logo.png" alt="ASR Logo" onerror="this.style.display='none'"/>
+      <img src="${logoSrc}" alt="ASR Logo" style="object-fit:contain"/>
       <div class="brand">
         <h1>ASR Academic Research Solutions</h1>
         <p>Empowering Research Excellence Globally</p>
@@ -368,11 +374,12 @@ export function generateInvoicePDF({ paper, payment, author }) {
         • Queries: <strong>accounts@asracademic.com</strong> &nbsp;|&nbsp; <strong>+91 95152 07724</strong>
       </p>
     </div>
-    <div class="sig-block">
-      <div style="height:36px"></div>
-      <div class="sig-line"></div>
-      <strong>Authorised Signatory</strong>
-      <p>ASR Academic Research Solutions</p>
+    <div class="sig-block" style="text-align:right">
+      <div style="display:inline-block;background:#eff6ff;border:1px solid #bfdbfe;color:#1d4ed8;padding:6px 12px;border-radius:8px;font-size:11px;font-weight:800;letter-spacing:0.4px;margin-bottom:8px">
+        ✓ DIGITALLY GENERATED INVOICE
+      </div>
+      <p style="font-size:11px;color:#475569;font-weight:600;margin:0">No physical signature required</p>
+      <p style="font-size:11px;color:#0f172a;font-weight:700;margin-top:4px">ASR Academic Research Solutions</p>
       <p style="font-size:10px;color:#94a3b8;margin-top:2px">GSTIN: 29AABCA1234F1Z5</p>
     </div>
   </div>

@@ -56,7 +56,26 @@ const AdminNewPaper = () => {
   };
 
   const updateAuthorRow = (id, field, value) => {
-    setAuthorRows(prev => prev.map(a => a.id === id ? { ...a, [field]: value } : a));
+    setAuthorRows(prev => prev.map(a => {
+      if (a.id !== id) return a;
+      const updated = { ...a, [field]: value };
+
+      // Auto-fill author name if matching registered author email is chosen or typed
+      if (field === 'email') {
+        const found = authors.find(auth => auth.email?.toLowerCase().trim() === value.toLowerCase().trim());
+        if (found && found.full_name && !a.name) {
+          updated.name = found.full_name;
+        }
+      }
+      // Auto-fill author email if matching registered author name is chosen or typed
+      if (field === 'name') {
+        const found = authors.find(auth => auth.full_name?.toLowerCase().trim() === value.toLowerCase().trim());
+        if (found && found.email && !a.email) {
+          updated.email = found.email;
+        }
+      }
+      return updated;
+    }));
   };
 
   const totalAuthorsAdvance = authorRows.reduce((sum, a) => sum + (Number(a.advance) || 0), 0);
@@ -716,6 +735,7 @@ const AdminNewPaper = () => {
                         <input
                           type="text"
                           required
+                          list="authors-names-list"
                           placeholder="Author Full Name"
                           value={author.name}
                           onChange={e => updateAuthorRow(author.id, 'name', e.target.value)}
@@ -727,6 +747,7 @@ const AdminNewPaper = () => {
                         <input
                           type="email"
                           required
+                          list="authors-emails-list"
                           placeholder="Author Email (Used for 2FA)"
                           value={author.email}
                           onChange={e => updateAuthorRow(author.id, 'email', e.target.value)}
@@ -773,6 +794,23 @@ const AdminNewPaper = () => {
                     </div>
                   ))}
                 </div>
+
+                {/* Datalist suggestions linked to verified registered authors in database */}
+                <datalist id="authors-emails-list">
+                  {authors.map((auth, idx) => (
+                    <option key={`email-${auth.id || idx}`} value={auth.email}>
+                      {auth.full_name ? `${auth.full_name} (${auth.email})` : auth.email}
+                    </option>
+                  ))}
+                </datalist>
+
+                <datalist id="authors-names-list">
+                  {authors.map((auth, idx) => (
+                    <option key={`name-${auth.id || idx}`} value={auth.full_name}>
+                      {auth.email}
+                    </option>
+                  ))}
+                </datalist>
 
                 {/* Ledger Totals Strip */}
                 <div style={{ display: 'flex', justifyContent: 'flex-end', gap: '20px', marginTop: '14px', padding: '10px 14px', background: '#0b1a30', borderRadius: '8px', color: '#fff', fontSize: '13px', fontWeight: 700 }}>
