@@ -53,11 +53,13 @@ const AdminProofs = () => {
   }, []);
 
   const handleFileChange = (e) => {
-    if (e.target.files && e.target.files[0]) {
-      const file = e.target.files[0];
-      setSelectedFile(file);
-      if (!customName) {
-        setCustomName(file.name);
+    if (e.target.files && e.target.files.length > 0) {
+      const filesArray = Array.from(e.target.files);
+      setSelectedFiles(filesArray);
+      if (filesArray.length === 1 && !customName) {
+        setCustomName(filesArray[0].name);
+      } else if (filesArray.length > 1) {
+        setCustomName('');
       }
     }
   };
@@ -69,56 +71,70 @@ const AdminProofs = () => {
       setErrorMsg('Please select a target manuscript.');
       return;
     }
-    if (!selectedFile) {
-      setErrorMsg('Please choose a file (PDF or image).');
+    if (!selectedFiles || selectedFiles.length === 0) {
+      setErrorMsg('Please choose one or more files (PDF or image).');
       return;
     }
 
     setUploading(true);
     const token = getAuthToken();
+    const headers = { Authorization: `Bearer ${token || 'default_admin_token'}` };
+
+    let uploadedCount = 0;
+    const failedFiles = [];
 
     try {
-      const formData = new FormData();
-      formData.append('file', selectedFile);
-      formData.append('paper_id', selectedPaperId);
-      formData.append('document_category', category);
-      formData.append('custom_name', customName || selectedFile.name);
+      for (let i = 0; i < selectedFiles.length; i++) {
+        const file = selectedFiles[i];
+        setUploadProgress(`Uploading ${i + 1} of ${selectedFiles.length}: ${file.name}...`);
 
-      const headers = {};
-      headers['Authorization'] = `Bearer ${token || 'default_admin_token'}`;
+        const formData = new FormData();
+        formData.append('file', file);
+        formData.append('paper_id', selectedPaperId);
+        formData.append('document_category', category);
+        formData.append(
+          'custom_name',
+          selectedFiles.length === 1 ? (customName || file.name) : file.name
+        );
 
-      const res = await fetch(`${API_BASE}/documents/upload`, {
-        method: 'POST',
-        headers,
-        body: formData
-      });
+        const res = await fetch(`${API_BASE}/documents/upload`, {
+          method: 'POST',
+          headers,
+          body: formData
+        });
 
-      if (!res.ok) {
-        const errorText = await res.text();
-        let errMsg = `Upload failed with status ${res.status}`;
-        try {
-          const parsed = JSON.parse(errorText);
-          if (parsed && parsed.message) errMsg = parsed.message;
-        } catch (_) {}
-        setUploading(false);
-        setErrorMsg(errMsg);
-        return;
+        if (!res.ok) {
+          failedFiles.push(file.name);
+        } else {
+          const data = await res.json();
+          if (data && data.success) {
+            uploadedCount++;
+          } else {
+            failedFiles.push(file.name);
+          }
+        }
       }
 
-      const data = await res.json();
       setUploading(false);
+      setUploadProgress('');
 
-      if (data && data.success) {
-        setSuccessMsg(`✓ Document "${data.document.document_name}" successfully uploaded to Cloudinary!`);
-        setSelectedFile(null);
+      if (uploadedCount > 0) {
+        setSuccessMsg(
+          `✓ ${uploadedCount} document${uploadedCount > 1 ? 's' : ''} successfully uploaded to Cloudinary!`
+        );
+        setSelectedFiles([]);
         setCustomName('');
+        e.target.reset();
         loadData();
         setTimeout(() => setSuccessMsg(''), 5000);
-      } else {
-        setErrorMsg(data?.message || 'Failed to upload document to Cloudinary.');
+      }
+
+      if (failedFiles.length > 0) {
+        setErrorMsg(`Failed to upload: ${failedFiles.join(', ')}`);
       }
     } catch (err) {
       setUploading(false);
+      setUploadProgress('');
       setErrorMsg(`Upload failed: ${err.message || 'Please check network connection'}`);
     }
   };
