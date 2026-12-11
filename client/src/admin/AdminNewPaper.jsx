@@ -95,7 +95,7 @@ const AdminNewPaper = () => {
   });
 
   // Optional proof upload attached directly during registration
-  const [proofFile, setProofFile] = useState(null);
+  const [proofFiles, setProofFiles] = useState([]);
   const [proofCategory, setProofCategory] = useState('Submission Confirmation Proof');
   const [proofDisplayName, setProofDisplayName] = useState('');
 
@@ -322,22 +322,25 @@ const AdminNewPaper = () => {
     if (res && res.success) {
       const createdPaperId = res.papers?.[0]?.id;
 
-      // If proof file was attached, upload it directly to Cloudinary
-      if (proofFile && createdPaperId) {
-        try {
-          const uploadData = new FormData();
-          uploadData.append('file', proofFile);
-          uploadData.append('paper_id', createdPaperId);
-          uploadData.append('document_category', proofCategory);
-          uploadData.append('custom_name', proofDisplayName || proofFile.name);
+      // If proof files were attached, upload each directly to Cloudinary
+      if (proofFiles.length > 0 && createdPaperId) {
+        for (let i = 0; i < proofFiles.length; i++) {
+          const file = proofFiles[i];
+          try {
+            const uploadData = new FormData();
+            uploadData.append('file', file);
+            uploadData.append('paper_id', createdPaperId);
+            uploadData.append('document_category', proofCategory);
+            uploadData.append('custom_name', proofFiles.length === 1 ? (proofDisplayName || file.name) : file.name);
 
-          await fetch(`${API_BASE}/documents/upload`, {
-            method: 'POST',
-            headers: { Authorization: `Bearer ${token || 'default_admin_token'}` },
-            body: uploadData
-          });
-        } catch (uploadErr) {
-          console.warn('Paper registered, but attached proof upload had warning:', uploadErr);
+            await fetch(`${API_BASE}/documents/upload`, {
+              method: 'POST',
+              headers: { Authorization: `Bearer ${token || 'default_admin_token'}` },
+              body: uploadData
+            });
+          } catch (uploadErr) {
+            console.warn(`Paper registered, but attached proof "${file.name}" upload had warning:`, uploadErr);
+          }
         }
       }
 
@@ -902,16 +905,18 @@ const AdminNewPaper = () => {
 
                   <div>
                     <label style={{ display: 'block', fontSize: '12px', fontWeight: 700, color: '#0f172a', marginBottom: '4px' }}>
-                      Attach File (PDF, PNG, JPG)
+                      Attach Files (PDF, PNG, JPG — Select Multiple)
                     </label>
                     <input
                       type="file"
+                      multiple
                       accept=".pdf,image/png,image/jpeg,image/jpg"
                       onChange={e => {
-                        if (e.target.files && e.target.files[0]) {
-                          setProofFile(e.target.files[0]);
-                          if (!proofDisplayName) {
-                            setProofDisplayName(e.target.files[0].name);
+                        if (e.target.files && e.target.files.length > 0) {
+                          const filesArray = Array.from(e.target.files);
+                          setProofFiles(filesArray);
+                          if (filesArray.length === 1 && !proofDisplayName) {
+                            setProofDisplayName(filesArray[0].name);
                           }
                         }
                       }}
@@ -920,10 +925,17 @@ const AdminNewPaper = () => {
                   </div>
                 </div>
 
-                {proofFile && (
-                  <div style={{ marginTop: '8px', fontSize: '12px', color: '#16a34a', fontWeight: 600, display: 'flex', alignItems: 'center', gap: '6px' }}>
-                    <CheckCircle size={14} color="#16a34a" />
-                    <span>Selected: {proofFile.name} ({(proofFile.size / (1024 * 1024)).toFixed(2)} MB)</span>
+                {proofFiles.length > 0 && (
+                  <div style={{ marginTop: '8px', padding: '8px 10px', background: '#f0fdf4', border: '1px solid #bbf7d0', borderRadius: '6px', fontSize: '12px', color: '#16a34a', fontWeight: 600 }}>
+                    <div style={{ display: 'flex', alignItems: 'center', gap: '6px' }}>
+                      <CheckCircle size={14} color="#16a34a" />
+                      <span>{proofFiles.length} file{proofFiles.length > 1 ? 's' : ''} selected:</span>
+                    </div>
+                    <ul style={{ margin: '4px 0 0 20px', padding: 0, fontWeight: 500 }}>
+                      {proofFiles.map((f, idx) => (
+                        <li key={idx}>{f.name} ({(f.size / (1024 * 1024)).toFixed(2)} MB)</li>
+                      ))}
+                    </ul>
                   </div>
                 )}
               </div>

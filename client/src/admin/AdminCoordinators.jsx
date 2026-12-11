@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import AdminLayout from './AdminLayout';
 import { api } from '../portal/apiService';
-import { SlidersHorizontal, User, Phone, Mail, Building, CheckCircle, ShieldCheck, Plus, X } from 'lucide-react';
+import { SlidersHorizontal, User, Mail, Building, CheckCircle, ShieldCheck, Plus, X, Trash2 } from 'lucide-react';
 
 const AdminCoordinators = () => {
   const [coordinators, setCoordinators] = useState([]);
@@ -119,25 +119,57 @@ const AdminCoordinators = () => {
                 boxShadow: '0 2px 6px rgba(0,0,0,0.02)'
               }}
             >
-              <div style={{ display: 'flex', alignItems: 'center', gap: '14px', marginBottom: '16px' }}>
-                <div style={{
-                  width: '48px',
-                  height: '48px',
-                  borderRadius: '50%',
-                  background: '#eff6ff',
-                  color: '#2563eb',
-                  display: 'flex',
-                  alignItems: 'center',
-                  justifyContent: 'center',
-                  fontWeight: 800,
-                  fontSize: '18px'
-                }}>
-                  {coord.name.charAt(4) || coord.name.charAt(0) || 'C'}
+              <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: '12px', marginBottom: '16px' }}>
+                <div style={{ display: 'flex', alignItems: 'center', gap: '14px' }}>
+                  <div style={{
+                    width: '48px',
+                    height: '48px',
+                    borderRadius: '50%',
+                    background: '#eff6ff',
+                    color: '#2563eb',
+                    display: 'flex',
+                    alignItems: 'center',
+                    justifyContent: 'center',
+                    fontWeight: 800,
+                    fontSize: '18px',
+                    flexShrink: 0
+                  }}>
+                    {coord.name.charAt(4) || coord.name.charAt(0) || 'C'}
+                  </div>
+                  <div>
+                    <h4 style={{ margin: 0, fontSize: '16px', color: '#0f172a', fontWeight: 700 }}>{coord.name}</h4>
+                    <span style={{ fontSize: '12.5px', color: '#64748b' }}>{coord.title}</span>
+                  </div>
                 </div>
-                <div>
-                  <h4 style={{ margin: 0, fontSize: '16px', color: '#0f172a', fontWeight: 700 }}>{coord.name}</h4>
-                  <span style={{ fontSize: '12.5px', color: '#64748b' }}>{coord.title}</span>
-                </div>
+                <button
+                  type="button"
+                  onClick={async () => {
+                    if (!window.confirm(`Remove coordinator "${coord.name}"?`)) return;
+                    const token = getAuthToken();
+                    const res = await api.deleteCoordinator(token, coord.id);
+                    if (res && res.success) {
+                      setSuccessMsg(`Coordinator "${coord.name}" removed.`);
+                      loadCoordinators();
+                      setTimeout(() => setSuccessMsg(''), 3500);
+                    } else {
+                      setErrorMsg(res?.message || 'Failed to remove coordinator.');
+                    }
+                  }}
+                  title="Remove coordinator"
+                  style={{
+                    background: '#fef2f2',
+                    border: '1px solid #fecaca',
+                    color: '#dc2626',
+                    borderRadius: '8px',
+                    padding: '6px 8px',
+                    cursor: 'pointer',
+                    display: 'inline-flex',
+                    alignItems: 'center',
+                    justifyContent: 'center'
+                  }}
+                >
+                  <Trash2 size={15} />
+                </button>
               </div>
 
               <div style={{ display: 'flex', flexDirection: 'column', gap: '10px', fontSize: '13px', color: '#334155' }}>
@@ -148,10 +180,6 @@ const AdminCoordinators = () => {
                 <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
                   <Mail size={16} color="#64748b" />
                   <span style={{ color: '#2563eb' }}>{coord.email}</span>
-                </div>
-                <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                  <Phone size={16} color="#64748b" />
-                  <span>{coord.phone}</span>
                 </div>
               </div>
 

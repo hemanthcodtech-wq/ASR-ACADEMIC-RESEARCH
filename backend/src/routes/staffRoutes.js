@@ -60,6 +60,22 @@ router.post('/coordinators/create', authenticateToken, async (req, res) => {
   }
 });
 
+// Delete a coordinator by ID
+router.delete('/coordinators/:id', authenticateToken, async (req, res) => {
+  try {
+    const id = req.params.id;
+    const beforeLen = db.store.coordinators.length;
+    db.store.coordinators = db.store.coordinators.filter(c => String(c.id) !== String(id));
+    if (db.store.coordinators.length === beforeLen) {
+      return res.status(404).json({ success: false, message: 'Coordinator not found.' });
+    }
+    if (typeof db.save === 'function') db.save();
+    return res.json({ success: true, message: 'Coordinator removed successfully.' });
+  } catch (error) {
+    return res.status(500).json({ success: false, message: 'Failed to delete coordinator.' });
+  }
+});
+
 // Assign coordinator to a manuscript
 router.patch('/papers/:id/assign-coordinator', authenticateToken, async (req, res) => {
   try {

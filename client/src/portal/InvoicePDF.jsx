@@ -2,12 +2,20 @@
  * InvoicePDF — opens a styled print window and triggers Save-as-PDF.
  * No external dependencies; uses window.print() with a dedicated print stylesheet.
  */
-import logoImg from '../assets/logo.png';
+import logoImg from '../assets/ologo.png';
+import sealImg from '../assets/seal.png';
+import signImg from '../assets/sign.png';
 
 export function generateInvoicePDF({ paper, payment, author }) {
   const logoSrc = logoImg.startsWith('data:') || logoImg.startsWith('http')
     ? logoImg
     : new URL(logoImg, window.location.origin).href;
+  const sealSrc = sealImg.startsWith('data:') || sealImg.startsWith('http')
+    ? sealImg
+    : new URL(sealImg, window.location.origin).href;
+  const signSrc = signImg.startsWith('data:') || signImg.startsWith('http')
+    ? signImg
+    : new URL(signImg, window.location.origin).href;
   const fmt = (n) => `₹${Number(n).toLocaleString('en-IN', { minimumFractionDigits: 2 })}`;
 
   const invoiceNo   = payment?.invoice_number || payment?.invoiceId || 'INV-ASR-0000';
@@ -30,8 +38,6 @@ export function generateInvoicePDF({ paper, payment, author }) {
 
   if (rawServices && rawServices.length > 0) {
     baseAmt     = rawServices.reduce((s, r) => s + (r.included ? 0 : Number(r.price) || 0), 0);
-    cgst        = Math.round(baseAmt * 0.09);
-    sgst        = cgst;
     serviceRows = rawServices.map((svc, i) => `
       <tr>
         <td>${String(i + 1).padStart(2, '0')}</td>
@@ -39,30 +45,28 @@ export function generateInvoicePDF({ paper, payment, author }) {
           <span class="item-desc">${svc.name}</span>
           <span class="item-sub">${svc.desc || ''}</span>
         </td>
-        <td>${svc.hsn || '998314'}</td>
+        <td>${svc.hsn || '999293'}</td>
         <td>1</td>
         <td class="right">${svc.included ? 'Included' : fmt(svc.price)}</td>
         <td class="right">${svc.included ? '—' : fmt(svc.price)}</td>
       </tr>`).join('');
   } else {
-    baseAmt     = Math.round(totalAmt / 1.18);
-    cgst        = Math.round((totalAmt - baseAmt) / 2);
-    sgst        = cgst;
+    baseAmt     = totalAmt;
     serviceRows = `
       <tr>
         <td>01</td>
         <td><span class="item-desc">Academic Publication Processing Charge (APC)</span><span class="item-sub">End-to-end manuscript submission, peer-review facilitation, editorial coordination &amp; journal placement services</span></td>
-        <td>998314</td><td>1</td><td class="right">${fmt(baseAmt)}</td><td class="right">${fmt(baseAmt)}</td>
+        <td>999293</td><td>1</td><td class="right">${fmt(baseAmt)}</td><td class="right">${fmt(baseAmt)}</td>
       </tr>
       <tr>
         <td>02</td>
         <td><span class="item-desc">Plagiarism &amp; Similarity Audit (Turnitin)</span><span class="item-sub">Authenticated similarity report with AI-detection summary</span></td>
-        <td>998314</td><td>1</td><td class="right">Included</td><td class="right">—</td>
+        <td>999293</td><td>1</td><td class="right">Included</td><td class="right">—</td>
       </tr>
       <tr>
         <td>03</td>
         <td><span class="item-desc">Technical Proofreading &amp; Formatting</span><span class="item-sub">Journal-specific formatting, language editing &amp; compliance check</span></td>
-        <td>998314</td><td>1</td><td class="right">Included</td><td class="right">—</td>
+        <td>999293</td><td>1</td><td class="right">Included</td><td class="right">—</td>
       </tr>`;
   }
 
@@ -106,7 +110,7 @@ export function generateInvoicePDF({ paper, payment, author }) {
     color:#fff;
   }
   .inv-header .logo-wrap{display:flex;align-items:center;gap:16px}
-  .inv-header .logo-wrap img{width:76px;height:76px;border-radius:12px;background:#fff;padding:6px;flex-shrink:0}
+  .inv-header .logo-wrap img{width:105px;height:105px;border-radius:14px;background:#fff;padding:6px;flex-shrink:0}
   .inv-header .brand h1{font-size:20px;font-weight:900;letter-spacing:-0.3px}
   .inv-header .brand p{font-size:11px;color:#93c5fd;margin-top:2px}
   .inv-header .brand .gst-tag{
@@ -251,11 +255,10 @@ export function generateInvoicePDF({ paper, payment, author }) {
       <div class="brand">
         <h1>ASR Academic Research Solutions</h1>
         <p>Empowering Research Excellence Globally</p>
-        <span class="gst-tag">GSTIN: 29AABCA1234F1Z5 &nbsp;|&nbsp; PAN: AABCA1234F</span>
       </div>
     </div>
     <div class="inv-meta">
-      <div class="inv-label">Tax Invoice</div>
+      <div class="inv-label">Official Invoice</div>
       <div class="inv-number">${invoiceNo}</div>
       <div><span class="status-badge">${status.toUpperCase()}</span></div>
       <div class="date-line">Issue Date: ${issueDate}</div>
@@ -326,16 +329,8 @@ export function generateInvoicePDF({ paper, payment, author }) {
   <div class="totals-wrap">
     <div class="totals-box">
       <div class="totals-row">
-        <span class="label">Sub-Total (Base Amount)</span>
-        <span class="val">${fmt(baseAmt)}</span>
-      </div>
-      <div class="totals-row">
-        <span class="label">CGST @ 9%</span>
-        <span class="val">${fmt(cgst)}</span>
-      </div>
-      <div class="totals-row">
-        <span class="label">SGST @ 9%</span>
-        <span class="val">${fmt(sgst)}</span>
+        <span class="label">Total Amount</span>
+        <span class="val">${fmt(totalAmt)}</span>
       </div>
       <div class="totals-row">
         <span class="label">Amount Paid</span>
@@ -369,19 +364,18 @@ export function generateInvoicePDF({ paper, payment, author }) {
       <strong>Terms &amp; Notes</strong>
       <p>
         • This is a computer-generated tax invoice and is valid without a physical signature.<br/>
-        • GST is charged as per applicable Indian tax regulations (CGST + SGST @ 18%).<br/>
+        • Our services fall under Education &amp; Research; no GST or tax is applicable.<br/>
         • For university reimbursement, this invoice is accepted as an official institutional document.<br/>
-        • Contact Support Team : <strong>support@asracademicresearch.com</strong><br/>
-        &nbsp;&nbsp;(or) Accounts Department Directly : <strong>asrasracctsdepartment@gmail.com</strong>
+        • Contact Support Team : <strong>support@asracademicresearch.com</strong> (or) Accounts Department Directly : <strong>asracctsdepartment@gmail.com</strong>
       </p>
     </div>
     <div class="sig-block" style="text-align:right">
-      <div style="display:inline-block;background:#eff6ff;border:1px solid #bfdbfe;color:#1d4ed8;padding:6px 12px;border-radius:8px;font-size:11px;font-weight:800;letter-spacing:0.4px;margin-bottom:8px">
-        ✓ DIGITALLY GENERATED INVOICE
+      <div style="position:relative;display:inline-block;width:120px;height:110px;margin-bottom:6px">
+        <img src="${sealSrc}" alt="ASR Seal" style="width:110px;height:110px;object-fit:contain;display:block;margin:0 auto"/>
+        <img src="${signSrc}" alt="Authorised Signature" style="position:absolute;bottom:-6px;left:50%;transform:translateX(-50%);width:120px;height:auto;object-fit:contain;pointer-events:none"/>
       </div>
-      <p style="font-size:11px;color:#475569;font-weight:600;margin:0">No physical signature required</p>
-      <p style="font-size:11px;color:#0f172a;font-weight:700;margin-top:4px">ASR Academic Research Solutions</p>
-      <p style="font-size:10px;color:#94a3b8;margin-top:2px">GSTIN: 29AABCA1234F1Z5</p>
+      <strong style="font-size:12px;color:#0b1a30">Accounts Department</strong>
+      <p style="font-size:11px;color:#0f172a;font-weight:700;margin-top:2px">ASR Academic Research Solutions</p>
     </div>
   </div>
 

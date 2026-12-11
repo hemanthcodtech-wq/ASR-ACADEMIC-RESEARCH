@@ -211,6 +211,20 @@ export const api = {
     }
   },
 
+  async deleteCoordinator(token, id) {
+    try {
+      const res = await fetch(`${API_BASE}/staff/coordinators/${id}`, {
+        method: 'DELETE',
+        headers: {
+          Authorization: `Bearer ${token}`
+        }
+      });
+      return await res.json();
+    } catch (e) {
+      return { success: false, message: 'Failed to delete coordinator.' };
+    }
+  },
+
   async updatePaymentStatus(token, paymentId, paymentData) {
     try {
       const res = await fetch(`${API_BASE}/staff/payments/${paymentId}/status`, {

@@ -15,7 +15,7 @@ import {
   Shield,
   Layers,
   BookOpen,
-  DollarSign,
+  IndianRupee,
   FileCheck,
   Send,
   ArrowRight,
@@ -516,7 +516,7 @@ const AuthorDashboard = () => {
                   >
                     <div className="card-top-header" style={{ marginBottom: '14px', paddingBottom: '10px' }}>
                       <div style={{ display: 'flex', alignItems: 'center', gap: '8px' }}>
-                        <DollarSign size={18} color="#16a34a" />
+                        <IndianRupee size={18} color="#16a34a" />
                         <h3 style={{ fontSize: '16px', fontWeight: 800, margin: 0, color: '#0f172a' }}>
                           My Fee &amp; Payment Summary
                         </h3>

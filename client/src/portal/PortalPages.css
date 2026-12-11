@@ -2059,6 +2059,17 @@
   .doc-criteria-grid {
     grid-template-columns: 1fr;
   }
+  .invoice-download-cta-box {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 14px;
+    padding: 16px 14px;
+  }
+  .btn-download-tax-invoice {
+    width: 100%;
+    justify-content: center;
+    padding: 11px 16px;
+  }
 }
 
 @media (max-width: 480px) {
