@@ -20,8 +20,8 @@ export function generateInvoicePDF({ paper, payment, author }) {
   const method      = payment?.payment_method || 'Bank Transfer (NEFT)';
   const txRef       = payment?.transaction_ref || '—';
   const status      = payment?.payment_status || 'Paid';
-  const authorName  = author?.fullName || author?.name || 'Author';
-  const authorEmail = author?.email || '';
+  const authorName  = author?.fullName || author?.full_name || author?.name || payment?.author_name || paper?.primary_author_name || 'Author';
+  const authorEmail = author?.email || payment?.author_email || paper?.primary_author_email || '';
   const authorInst  = author?.institution || paper?.department || '';
 
   // Use admin-configured services if available, else derive from total
@@ -105,8 +105,8 @@ export function generateInvoicePDF({ paper, payment, author }) {
     display:flex;justify-content:space-between;align-items:flex-start;
     color:#fff;
   }
-  .inv-header .logo-wrap{display:flex;align-items:center;gap:14px}
-  .inv-header .logo-wrap img{width:52px;height:52px;border-radius:10px;background:#fff;padding:4px}
+  .inv-header .logo-wrap{display:flex;align-items:center;gap:16px}
+  .inv-header .logo-wrap img{width:76px;height:76px;border-radius:12px;background:#fff;padding:6px;flex-shrink:0}
   .inv-header .brand h1{font-size:20px;font-weight:900;letter-spacing:-0.3px}
   .inv-header .brand p{font-size:11px;color:#93c5fd;margin-top:2px}
   .inv-header .brand .gst-tag{
@@ -267,10 +267,10 @@ export function generateInvoicePDF({ paper, payment, author }) {
       <div class="cell-label">Billed From</div>
       <strong>ASR Academic Research Solutions</strong>
       <p>
-        #42, 3rd Floor, Prestige Tech Park,<br/>
-        Outer Ring Road, Marathahalli,<br/>
-        Bengaluru – 560 103, Karnataka, India<br/>
-        <span class="mono">support@asracademic.com</span><br/>
+        #01, Kumathe Complex, TQ: Babaleshwar,<br/>
+        Dist: Vijayapur, Kumathe,<br/>
+        Karnataka – 586113, India<br/>
+        <span class="mono">support@asracademicresearch.com</span><br/>
         <span class="mono">+91 95152 07724</span>
       </p>
     </div>
@@ -371,7 +371,8 @@ export function generateInvoicePDF({ paper, payment, author }) {
         • This is a computer-generated tax invoice and is valid without a physical signature.<br/>
         • GST is charged as per applicable Indian tax regulations (CGST + SGST @ 18%).<br/>
         • For university reimbursement, this invoice is accepted as an official institutional document.<br/>
-        • Queries: <strong>accounts@asracademic.com</strong> &nbsp;|&nbsp; <strong>+91 95152 07724</strong>
+        • Contact Support Team : <strong>support@asracademicresearch.com</strong><br/>
+        &nbsp;&nbsp;(or) Accounts Department Directly : <strong>asrasracctsdepartment@gmail.com</strong>
       </p>
     </div>
     <div class="sig-block" style="text-align:right">

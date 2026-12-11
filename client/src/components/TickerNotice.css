@@ -76,7 +76,7 @@
   display: inline-flex;
   white-space: nowrap;
   will-change: transform;
-  animation: asr-ticker-scroll 80s linear infinite;
+  animation: asr-ticker-scroll 140s linear infinite;
 }
 
 .asr-ticker-track:hover {

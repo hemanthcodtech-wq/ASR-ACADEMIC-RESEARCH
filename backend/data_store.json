@@ -293,9 +293,96 @@
       "last_login": null,
       "username": "mrramehkothapalli",
       "password": "AuthorPassword123!"
+    },
+    {
+      "id": 29,
+      "email": "drkashokcse@svecw.edu.in",
+      "full_name": "Ashok",
+      "role": "author",
+      "phone": "+91 9515207724",
+      "institution": "Academic Researcher",
+      "created_at": "2026-12-04T14:36:25.753Z",
+      "last_login": null,
+      "username": "drkashokcse",
+      "password": "AuthorPassword123!"
     }
   ],
   "papers": [
+    {
+      "id": "ASR-2026-510",
+      "title": "Facial Recognition Using Discriminative Feature Learning and Similarity",
+      "primary_author_email": "drkashokcse@svecw.edu.in",
+      "target_journal": "Energy Conversion and Management (Elsevier)",
+      "indexing_tier": "Scopus - Q1 / Q2",
+      "status": "Submitted",
+      "stage_number": 4,
+      "submission_date": "2026-12-03T18:30:00.000Z",
+      "expected_decision_date": null,
+      "assigned_department": "Editorial Intake & Review Cell",
+      "assigned_coordinator": "Dr. Rajesh K. (Senior Publication Lead)",
+      "coordinator_phone": "+91 9515207724",
+      "author_positions": "1. Ashok",
+      "co_authors": "",
+      "abstract_text": "",
+      "next_step_action": "Manuscript status: Submitted in Energy Conversion and Management (Elsevier). Tracking active on ASR ManuTrack.",
+      "created_at": "2026-12-04T14:36:27.518Z",
+      "updated_at": "2026-12-04T14:36:27.518Z",
+      "stage_title": "Submitted",
+      "total_amount": "0.00",
+      "paid_amount": "0.00",
+      "services": [],
+      "author_ledger": null
+    },
+    {
+      "id": "ASR-2026-198",
+      "title": "Attacks for Secure Facial Recognition Using Discriminative",
+      "primary_author_email": "askoujalagi@gmail.com",
+      "target_journal": "Energy Conversion and Management (Elsevier)",
+      "indexing_tier": "SCI / SCIE / - Q1/Q2",
+      "status": "Submitted",
+      "stage_number": 4,
+      "submission_date": "2026-12-02T18:30:00.000Z",
+      "expected_decision_date": null,
+      "assigned_department": "Editorial Intake & Review Cell",
+      "assigned_coordinator": "Dr. Rajesh K. (Senior Publication Lead)",
+      "coordinator_phone": "+91 9515207724",
+      "author_positions": "1. Dr. Ashok",
+      "co_authors": "",
+      "abstract_text": "",
+      "next_step_action": "Manuscript status: Submitted in Energy Conversion and Management (Elsevier). Tracking active on ASR ManuTrack.",
+      "created_at": "2026-12-03T10:36:57.279Z",
+      "updated_at": "2026-12-03T10:36:57.279Z",
+      "stage_title": "Submitted",
+      "total_amount": "25000.00",
+      "paid_amount": "5000.00",
+      "services": [],
+      "author_ledger": null
+    },
+    {
+      "id": "ASR-2026-206",
+      "title": "Learning and Similarity Analysis in Identity Verification Systems",
+      "primary_author_email": "chmh.saibaba@gmail.com",
+      "target_journal": "Energy Conversion and Management (Elsevier)",
+      "indexing_tier": "Scopus - Q1 / Q2",
+      "status": "Submitted",
+      "stage_number": 4,
+      "submission_date": "2026-12-02T18:30:00.000Z",
+      "expected_decision_date": null,
+      "assigned_department": "Editorial Intake & Review Cell",
+      "assigned_coordinator": "Dr. Rajesh K. (Senior Publication Lead)",
+      "coordinator_phone": "+91 9515207724",
+      "author_positions": "1. Dr. Ashok",
+      "co_authors": "",
+      "abstract_text": "",
+      "next_step_action": "Manuscript status: Submitted in Energy Conversion and Management (Elsevier). Tracking active on ASR ManuTrack.",
+      "created_at": "2026-12-03T10:34:12.235Z",
+      "updated_at": "2026-12-03T10:34:12.235Z",
+      "stage_title": "Submitted",
+      "total_amount": "25000.00",
+      "paid_amount": "5000.00",
+      "services": [],
+      "author_ledger": null
+    },
     {
       "id": "ASR-2026-101",
       "title": "Development of an Advanced Digital Twin Architecture Enhanced with Artificial Intelligence and Deep Learning Techniques for Continuous Patient Health Monitoring in Modern Healthcare Systems",
@@ -327,8 +414,8 @@
       "primary_author_email": "drashokkoujalagi@gmail.com",
       "target_journal": "Energy Conversion and Management (Elsevier)",
       "indexing_tier": "SCI / SCIE / - Q1/Q2",
-      "status": "Submitted",
-      "stage_number": 4,
+      "status": "Revision Requested",
+      "stage_number": 6,
       "submission_date": "2026-11-25T18:30:00.000Z",
       "expected_decision_date": null,
       "assigned_department": "Editorial Intake & Review Cell",
@@ -339,7 +426,7 @@
       "abstract_text": "",
       "next_step_action": "Manuscript status: Submitted in Energy Conversion and Management (Elsevier). Tracking active on ASR ManuTrack.",
       "created_at": "2026-11-26T02:56:58.700Z",
-      "updated_at": "2026-11-26T02:56:58.700Z",
+      "updated_at": "2026-12-04T14:41:30.886Z",
       "stage_title": "Submitted",
       "total_amount": "30.00",
       "paid_amount": "15.00",
@@ -539,10 +626,10 @@
       "abstract_text": "",
       "next_step_action": "Manuscript status: Submitted in Energy Conversion and Management (Elsevier). Tracking active on ASR ManuTrack.",
       "created_at": "2026-11-15T13:03:48.288Z",
-      "updated_at": "2026-11-15T13:03:48.288Z",
+      "updated_at": "2026-12-03T09:54:32.392Z",
       "stage_title": "Submitted",
       "total_amount": "1000.00",
-      "paid_amount": "0.00",
+      "paid_amount": "1000.00",
       "services": [],
       "author_ledger": null
     },
@@ -695,6 +782,42 @@
   ],
   "documents": [
     {
+      "id": 22,
+      "paper_id": "ASR-2026-510",
+      "document_name": "1788843758547-cropped.jpg",
+      "document_category": "Submission Confirmation Proof",
+      "file_url": "https://res.cloudinary.com/csujnj31/image/upload/v1796395018/asr_papers/ASR-2026-510/pj3iwjztj0phidyo7igi.jpg",
+      "file_size": "0.13 MB",
+      "mime_type": "application/pdf",
+      "uploaded_at": "2026-12-04T14:37:00.314Z",
+      "is_verified": true,
+      "is_cloudinary": true
+    },
+    {
+      "id": 21,
+      "paper_id": "ASR-2026-198",
+      "document_name": "PING-SAN Smart Grid Methodology Flowchart.png",
+      "document_category": "Submission Confirmation Proof",
+      "file_url": "https://res.cloudinary.com/csujnj31/image/upload/v1796294220/asr_papers/ASR-2026-198/fslhelzbvghi0sghh8pv.png",
+      "file_size": "1.68 MB",
+      "mime_type": "application/pdf",
+      "uploaded_at": "2026-12-03T10:37:00.778Z",
+      "is_verified": true,
+      "is_cloudinary": true
+    },
+    {
+      "id": 20,
+      "paper_id": "ASR-2026-206",
+      "document_name": "PING-SAN Smart Grid Methodology Flowchart.png",
+      "document_category": "Submission Confirmation Proof",
+      "file_url": "https://res.cloudinary.com/csujnj31/image/upload/v1796294055/asr_papers/ASR-2026-206/liafamqcb8vwa41nekgx.png",
+      "file_size": "1.68 MB",
+      "mime_type": "application/pdf",
+      "uploaded_at": "2026-12-03T10:34:16.368Z",
+      "is_verified": true,
+      "is_cloudinary": true
+    },
+    {
       "id": 19,
       "paper_id": "ASR-2026-909",
       "document_name": "1788843758547-cropped.jpg",
@@ -828,6 +951,60 @@
     }
   ],
   "payments": [
+    {
+      "id": 20,
+      "paper_id": "ASR-2026-198",
+      "author_email": "askoujalagi@gmail.com",
+      "invoice_number": "INV-ASR-2026-4693",
+      "total_amount": "25000.00",
+      "amount_paid": "5000.00",
+      "currency": "INR",
+      "payment_status": "Partial",
+      "payment_method": "NEFT / Net Banking",
+      "transaction_ref": "UTR-94217390",
+      "invoice_url": null,
+      "receipt_url": null,
+      "due_date": "2027-01-01T18:30:00.000Z",
+      "paid_at": null,
+      "created_at": "2026-12-03T10:36:57.500Z",
+      "transactions": [
+        {
+          "id": "tx_1796294217390_excel",
+          "amount": 5000,
+          "method": "NEFT / Net Banking",
+          "timestamp": "2026-12-03T10:36:57.390Z",
+          "transaction_ref": "UTR-94217390"
+        }
+      ],
+      "services": []
+    },
+    {
+      "id": 19,
+      "paper_id": "ASR-2026-206",
+      "author_email": "chmh.saibaba@gmail.com",
+      "invoice_number": "INV-ASR-2026-6577",
+      "total_amount": "25000.00",
+      "amount_paid": "5000.00",
+      "currency": "INR",
+      "payment_status": "Partial",
+      "payment_method": "NEFT / Net Banking",
+      "transaction_ref": "UTR-94052356",
+      "invoice_url": null,
+      "receipt_url": null,
+      "due_date": "2027-01-01T18:30:00.000Z",
+      "paid_at": null,
+      "created_at": "2026-12-03T10:34:12.463Z",
+      "transactions": [
+        {
+          "id": "tx_1796294052356_excel",
+          "amount": 5000,
+          "method": "NEFT / Net Banking",
+          "timestamp": "2026-12-03T10:34:12.356Z",
+          "transaction_ref": "UTR-94052356"
+        }
+      ],
+      "services": []
+    },
     {
       "id": 17,
       "paper_id": "ASR-2026-101",
@@ -1010,17 +1187,25 @@
       "author_email": "ashok@gmail.com",
       "invoice_number": "INV-ASR-2026-6251",
       "total_amount": "1000.00",
-      "amount_paid": "0.00",
+      "amount_paid": "1000.00",
       "currency": "INR",
-      "payment_status": "Pending",
+      "payment_status": "Paid",
       "payment_method": "NEFT / Net Banking",
       "transaction_ref": "Pending",
       "invoice_url": null,
       "receipt_url": null,
       "due_date": "2026-12-14T18:30:00.000Z",
-      "paid_at": null,
+      "paid_at": "2026-12-03T09:54:32.076Z",
       "created_at": "2026-11-15T13:03:48.519Z",
-      "transactions": [],
+      "transactions": [
+        {
+          "id": "tx_1796291672076",
+          "amount": 1000,
+          "method": "NEFT / Net Banking",
+          "timestamp": "2026-12-03T09:54:32.076Z",
+          "transaction_ref": "UTR-91672076"
+        }
+      ],
       "services": []
     },
     {
@@ -1132,6 +1317,61 @@
     }
   ],
   "notifications": [
+    {
+      "id": 50,
+      "recipient_email": "drashokkoujalagi@gmail.com",
+      "paper_id": "ASR-2026-455",
+      "title": "Status Updated: Revision Requested",
+      "message": "Your manuscript \"Advanced Detection of Single-Morphing Attacks for Secure Facial Recognition Using Discriminative Feature Learning and Similarity Analysis in Identity Verification Systems\" progressed to Stage 6: Revision Requested.",
+      "category": "review",
+      "is_read": false,
+      "email_dispatched": true,
+      "created_at": "2026-12-04T14:41:31.107Z"
+    },
+    {
+      "id": 49,
+      "recipient_email": "drkashokcse@svecw.edu.in",
+      "paper_id": "ASR-2026-510",
+      "title": "Manuscript \"Facial Recognition Using Discriminative ...\" Mapped",
+      "message": "Your manuscript \"Facial Recognition Using Discriminative Feature Learning and Similarity\" is registered on ASR ManuTrack (Status: Submitted). Your individual fee: Adv Paid ₹0, Pending ₹0.",
+      "category": "system",
+      "is_read": false,
+      "email_dispatched": true,
+      "created_at": "2026-12-04T14:36:27.764Z"
+    },
+    {
+      "id": 48,
+      "recipient_email": "askoujalagi@gmail.com",
+      "paper_id": "ASR-2026-198",
+      "title": "Manuscript \"Attacks for Secure Facial Recognition Us...\" Mapped",
+      "message": "Your manuscript \"Attacks for Secure Facial Recognition Using Discriminative\" is registered on ASR ManuTrack (Status: Submitted). Your individual fee: Adv Paid ₹5,000, Pending ₹20,000.",
+      "category": "system",
+      "is_read": false,
+      "email_dispatched": true,
+      "created_at": "2026-12-03T10:36:57.720Z"
+    },
+    {
+      "id": 47,
+      "recipient_email": "chmh.saibaba@gmail.com",
+      "paper_id": "ASR-2026-206",
+      "title": "Manuscript \"Learning and Similarity Analysis in Iden...\" Mapped",
+      "message": "Your manuscript \"Learning and Similarity Analysis in Identity Verification Systems\" is registered on ASR ManuTrack (Status: Submitted). Your individual fee: Adv Paid ₹5,000, Pending ₹20,000.",
+      "category": "system",
+      "is_read": false,
+      "email_dispatched": true,
+      "created_at": "2026-12-03T10:34:12.720Z"
+    },
+    {
+      "id": 46,
+      "recipient_email": "ashok@gmail.com",
+      "paper_id": "ASR-2026-868",
+      "title": "Payment Updated: ₹1,000 Received (Paid)",
+      "message": "Payment update for manuscript ASR-2026-868: Invoiced ₹1000.00, Total Paid ₹1,000, Remaining Balance ₹0.",
+      "category": "payment",
+      "is_read": false,
+      "email_dispatched": true,
+      "created_at": "2026-12-03T09:54:32.542Z"
+    },
     {
       "id": 45,
       "recipient_email": "mrramehkothapalli@gmail.com",
@@ -1519,6 +1759,62 @@
     }
   ],
   "auditLogs": [
+    {
+      "id": 27,
+      "author_email": "admin@asracademicresearch.com",
+      "action": "DOCUMENT_UPLOAD",
+      "details": "Uploaded 1788843758547-cropped.jpg to Cloudinary for ASR-2026-510",
+      "ip_address": null,
+      "created_at": "2026-12-04T14:37:00.547Z"
+    },
+    {
+      "id": 26,
+      "author_email": "admin@asracademicresearch.com",
+      "action": "BULK_EXCEL_IMPORT",
+      "details": "Imported 1 manuscripts with multi-author ledgers via Excel on ASR ManuTrack",
+      "ip_address": null,
+      "created_at": "2026-12-04T14:36:27.986Z"
+    },
+    {
+      "id": 25,
+      "author_email": "admin@asracademicresearch.com",
+      "action": "DOCUMENT_UPLOAD",
+      "details": "Uploaded PING-SAN Smart Grid Methodology Flowchart.png to Cloudinary for ASR-2026-198",
+      "ip_address": null,
+      "created_at": "2026-12-03T10:37:00.998Z"
+    },
+    {
+      "id": 24,
+      "author_email": "admin@asracademicresearch.com",
+      "action": "BULK_EXCEL_IMPORT",
+      "details": "Imported 1 manuscripts with multi-author ledgers via Excel on ASR ManuTrack",
+      "ip_address": null,
+      "created_at": "2026-12-03T10:36:57.940Z"
+    },
+    {
+      "id": 23,
+      "author_email": "admin@asracademicresearch.com",
+      "action": "DOCUMENT_UPLOAD",
+      "details": "Uploaded PING-SAN Smart Grid Methodology Flowchart.png to Cloudinary for ASR-2026-206",
+      "ip_address": null,
+      "created_at": "2026-12-03T10:34:16.595Z"
+    },
+    {
+      "id": 22,
+      "author_email": "admin@asracademicresearch.com",
+      "action": "BULK_EXCEL_IMPORT",
+      "details": "Imported 1 manuscripts with multi-author ledgers via Excel on ASR ManuTrack",
+      "ip_address": null,
+      "created_at": "2026-12-03T10:34:12.948Z"
+    },
+    {
+      "id": 21,
+      "author_email": "admin@asracademicresearch.com",
+      "action": "PAYMENT_STATUS_UPDATED",
+      "details": "Payment for invoice INV-ASR-2026-6251 updated: Paid ₹1000 of ₹1000.00 (Paid)",
+      "ip_address": null,
+      "created_at": "2026-12-03T09:54:32.591Z"
+    },
     {
       "id": 20,
       "author_email": "admin@asracademicresearch.com",

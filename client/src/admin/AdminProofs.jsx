@@ -14,8 +14,9 @@ const AdminProofs = () => {
   const [selectedPaperId, setSelectedPaperId] = useState(initialPaperId);
   const [category, setCategory] = useState('Submission Confirmation Proof');
   const [customName, setCustomName] = useState('');
-  const [selectedFile, setSelectedFile] = useState(null);
+  const [selectedFiles, setSelectedFiles] = useState([]);
   const [uploading, setUploading] = useState(false);
+  const [uploadProgress, setUploadProgress] = useState('');
   const [successMsg, setSuccessMsg] = useState('');
   const [errorMsg, setErrorMsg] = useState('');
 
@@ -279,17 +280,33 @@ const AdminProofs = () => {
 
               <div>
                 <label style={{ display: 'block', fontSize: '12.5px', fontWeight: 700, color: '#0f172a', marginBottom: '6px' }}>
-                  File (PDF, PNG, JPG) *
+                  Files (PDF, PNG, JPG — Select Multiple) *
                 </label>
                 <input
                   type="file"
+                  multiple
                   required
                   accept=".pdf,image/png,image/jpeg,image/jpg"
                   onChange={handleFileChange}
                   style={{ width: '100%', padding: '8px', borderRadius: '8px', border: '1px dashed #cbd5e1', background: '#f8fafc', fontSize: '13px' }}
                 />
+                {selectedFiles.length > 0 && (
+                  <div style={{ marginTop: '8px', padding: '8px 10px', background: '#f0fdf4', border: '1px solid #bbf7d0', borderRadius: '6px', fontSize: '12px', color: '#166534' }}>
+                    <strong>{selectedFiles.length} file{selectedFiles.length > 1 ? 's' : ''} selected:</strong>
+                    <ul style={{ margin: '4px 0 0 16px', padding: 0 }}>
+                      {selectedFiles.map((f, idx) => (
+                        <li key={idx}>{f.name} ({(f.size / (1024 * 1024)).toFixed(2)} MB)</li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
+                {uploadProgress && (
+                  <div style={{ marginTop: '8px', fontSize: '12px', fontWeight: 700, color: '#2563eb' }}>
+                    {uploadProgress}
+                  </div>
+                )}
                 <span style={{ fontSize: '11px', color: '#64748b', marginTop: '4px', display: 'block' }}>
-                  Max size: 30 MB. Cloudinary CDN automatically streams and generates secure download mirrors.
+                  Select 1 or multiple files (e.g., 4 journal submission proofs at once). Max 30 MB per file.
                 </span>
               </div>
 

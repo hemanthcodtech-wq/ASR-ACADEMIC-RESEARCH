@@ -62,7 +62,10 @@ const PaymentAccountPage = () => {
   const handleDownloadInvoice = () => {
     const session = localStorage.getItem('asr_author_user');
     let author = {};
-    try { author = session ? JSON.parse(session)?.user || {} : {}; } catch (_) {}
+    try {
+      const parsed = session ? JSON.parse(session) : {};
+      author = parsed?.user || parsed || {};
+    } catch (_) {}
     generateInvoicePDF({ paper: currentPaper, payment: activePayment, author });
     setReceiptMsg(`✓ Invoice opened in new tab — use "Save as PDF" or Ctrl+P / ⌘+P to download.`);
     setTimeout(() => setReceiptMsg(''), 5000);

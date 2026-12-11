@@ -425,34 +425,6 @@ const AuthorDashboard = () => {
                   </div>
                 </motion.div>
 
-                {/* Direct Coordinator Assistance Banner */}
-                <motion.div 
-                  variants={cardItemVariants}
-                  className="portal-content-card coordinator-banner-card"
-                >
-                  <div className="coordinator-info-wrap">
-                    <div className="coordinator-avatar">
-                      <User size={24} />
-                    </div>
-                    <div>
-                      <h3>Assigned ASR Publication Coordinator</h3>
-                      <p>
-                        Direct academic support line. Connect with <strong>{selectedPaper.assigned_coordinator || 'Dr. Rajesh K.'}</strong> for referee remarks or proof corrections.
-                      </p>
-                    </div>
-                  </div>
-                  <motion.a
-                    whileHover={{ scale: 1.03 }}
-                    whileTap={{ scale: 0.97 }}
-                    href={`https://wa.me/919515207724?text=Hello%20ASR%20Coordinator,%20inquiring%20about%20my%20paper%20${selectedPaper.id}`}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="btn-whatsapp-coordinator"
-                  >
-                    Chat on WhatsApp
-                  </motion.a>
-                </motion.div>
-
               </div>
 
               {/* Right Column: Submission Proofs & Account Summary */}
