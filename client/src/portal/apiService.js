@@ -168,6 +168,22 @@ export const api = {
     }
   },
 
+  async updateAuthorProfile(token, id, authorData) {
+    try {
+      const res = await fetch(`${API_BASE}/staff/authors/${id}`, {
+        method: 'PATCH',
+        headers: {
+          'Content-Type': 'application/json',
+          Authorization: `Bearer ${token}`
+        },
+        body: JSON.stringify(authorData)
+      });
+      return await res.json();
+    } catch (e) {
+      return { success: false, message: 'Failed to update author profile.' };
+    }
+  },
+
   async getAllPaymentsForAdmin(token) {
     try {
       const res = await fetch(`${API_BASE}/staff/payments`, {

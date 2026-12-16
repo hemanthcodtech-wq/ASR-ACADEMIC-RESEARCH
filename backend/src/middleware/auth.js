@@ -14,7 +14,7 @@ const authenticateToken = (req, res, next) => {
   if (token === 'default_admin_token' || token === 'mock_jwt_token') {
     req.user = {
       id: 1,
-      email: 'admin@asracademicresearch.com',
+      email: 'asrpublicationteam@gmail.com',
       role: 'staff',
       fullName: 'Chief Editorial Administrator'
     };

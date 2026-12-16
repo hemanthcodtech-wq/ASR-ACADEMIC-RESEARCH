@@ -33,7 +33,7 @@ export const AdminLayoutContainer = () => {
     const session = localStorage.getItem('asr_author_user');
     if (!session) {
       const defaultAdmin = {
-        email: 'admin@asracademicresearch.com',
+        email: 'asrpublicationteam@gmail.com',
         name: 'Chief Editorial Administrator',
         role: 'admin',
         token: 'default_admin_token'
@@ -46,7 +46,7 @@ export const AdminLayoutContainer = () => {
         setUser(parsed);
       } catch (e) {
         setUser({
-          email: 'admin@asracademicresearch.com',
+          email: 'asrpublicationteam@gmail.com',
           name: 'Chief Editorial Administrator',
           role: 'admin'
         });
@@ -118,7 +118,7 @@ export const AdminLayoutContainer = () => {
 
             <div className="portal-user-chip" style={{ background: '#1e293b', border: '1px solid #334155' }}>
               <span style={{ width: '8px', height: '8px', background: '#ef4444', borderRadius: '50%', display: 'inline-block' }}></span>
-              <span className="user-email-text" style={{ color: '#e2e8f0' }}>{user.email || 'admin@asracademicresearch.com'}</span>
+              <span className="user-email-text" style={{ color: '#e2e8f0' }}>{user.email || 'asrpublicationteam@gmail.com'}</span>
             </div>
 
             <motion.button 

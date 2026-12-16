@@ -16,7 +16,7 @@ export function generateInvoicePDF({ paper, payment, author }) {
   const signSrc = signImg.startsWith('data:') || signImg.startsWith('http')
     ? signImg
     : new URL(signImg, window.location.origin).href;
-  const fmt = (n) => `₹${Number(n).toLocaleString('en-IN', { minimumFractionDigits: 2 })}`;
+  const fmt = (n) => `₹${Math.abs(Number(n)).toLocaleString('en-IN', { minimumFractionDigits: 2 })}`;
 
   const invoiceNo   = payment?.invoice_number || payment?.invoiceId || 'INV-ASR-0000';
   const issueDate   = payment?.paid_at
@@ -334,7 +334,7 @@ export function generateInvoicePDF({ paper, payment, author }) {
       </div>
       <div class="totals-row">
         <span class="label">Amount Paid</span>
-        <span class="val" style="color:#15803d">− ${fmt(paidAmt)}</span>
+        <span class="val" style="color:#15803d">${fmt(paidAmt)}</span>
       </div>
       <div class="totals-row total-final">
         <span>Balance Due</span>
@@ -363,8 +363,6 @@ export function generateInvoicePDF({ paper, payment, author }) {
     <div class="notes">
       <strong>Terms &amp; Notes</strong>
       <p>
-        • This is a computer-generated tax invoice and is valid without a physical signature.<br/>
-        • Our services fall under Education &amp; Research; no GST or tax is applicable.<br/>
         • For university reimbursement, this invoice is accepted as an official institutional document.<br/>
         • Contact Support Team : <strong>support@asracademicresearch.com</strong> (or) Accounts Department Directly : <strong>asracctsdepartment@gmail.com</strong>
       </p>

@@ -3,6 +3,7 @@ const router = express.Router();
 const multer = require('multer');
 const db = require('../config/db');
 const { authenticateToken } = require('../middleware/auth');
+const { sendStatusUpdateEmail } = require('../config/mailer');
 const { uploadToCloudinary } = require('../config/cloudinary');
 
 // Configure Multer memory storage (keeps file in memory buffer for immediate Cloudinary streaming)
@@ -174,6 +175,28 @@ router.post('/upload', authenticateToken, upload.single('file'), async (req, res
     };
     db.store.auditLogs.push(logEntry);
     await db.saveAuditLog(logEntry);
+
+    // Notify author(s) via email about the newly uploaded proof/document
+    const paper = db.store.papers.find(p => p.id === paper_id);
+    if (paper) {
+      const recipients = new Set();
+      if (paper.primary_author_email) recipients.add(paper.primary_author_email);
+      if (Array.isArray(paper.authors)) {
+        paper.authors.forEach(a => {
+          if (a && a.email) recipients.add(a.email);
+        });
+      }
+      const statusLabel = `New Proof Uploaded: ${document_category || 'Document'} (${docName})`;
+      recipients.forEach(recipientEmail => {
+        sendStatusUpdateEmail(
+          recipientEmail,
+          paper.title,
+          paper.id,
+          statusLabel,
+          paper.stage_number || 4
+        );
+      });
+    }
 
     return res.status(201).json({
       success: true,

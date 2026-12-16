@@ -186,6 +186,34 @@ router.post('/authors/create', authenticateToken, async (req, res) => {
   }
 });
 
+// Update existing author profile (Admin / Staff)
+router.patch('/authors/:id', authenticateToken, async (req, res) => {
+  try {
+    const id = req.params.id;
+    const { full_name, email, institution, phone, role } = req.body;
+    const author = db.store.authors.find(a => String(a.id) === String(id));
+    if (!author) {
+      return res.status(404).json({ success: false, message: 'Author not found.' });
+    }
+
+    if (full_name) author.full_name = full_name.trim();
+    if (email) author.email = email.trim().toLowerCase();
+    if (institution !== undefined) author.institution = institution.trim();
+    if (phone !== undefined) author.phone = phone.trim();
+    if (role) author.role = role;
+
+    if (typeof db.save === 'function') db.save();
+
+    return res.json({
+      success: true,
+      message: `Author profile updated for ${author.full_name}.`,
+      author
+    });
+  } catch (error) {
+    return res.status(500).json({ success: false, message: 'Failed to update author profile.' });
+  }
+});
+
 // Map author to paper
 router.post('/map-author', authenticateToken, async (req, res) => {
   try {

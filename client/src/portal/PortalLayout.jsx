@@ -72,9 +72,7 @@ const PortalLayout = ({ children, activeNav, title, subtitle }) => {
               {mobileNavOpen ? <X size={20} /> : <Menu size={20} />}
             </button>
             <Link to="/author-dashboard" className="portal-logo-link">
-              <span className="portal-tag-badge">ASR PORTAL</span>
-              <span className="portal-sep">/</span>
-              <span className="portal-sub-brand">ASR ManuTrack</span>
+              <span className="portal-tag-badge">ASR ManuTrack</span>
             </Link>
           </div>
 

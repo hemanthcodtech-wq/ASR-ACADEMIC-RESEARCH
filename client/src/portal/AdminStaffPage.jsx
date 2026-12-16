@@ -439,7 +439,7 @@ const AdminStaffPage = () => {
               </thead>
               <tbody>
                 {(authors.length > 0 ? authors : [
-                  { id: 1, full_name: 'Chief Editorial Administrator', email: 'admin@asracademicresearch.com', role: 'admin', institution: 'ASR Head Office', phone: '+91 9515207724' },
+                  { id: 1, full_name: 'Chief Editorial Administrator', email: 'asrpublicationteam@gmail.com', role: 'admin', institution: 'ASR Head Office', phone: '+91 9515207724' },
                   { id: 2, full_name: 'Dr. Hemanth Kancharla', email: 'kancharlahemanth89@gmail.com', role: 'author', institution: 'Dept. of Electrical & Computer Engg', phone: '+91 9515207724' },
                   { id: 3, full_name: 'Prof. Kancharla', email: 'kancharla@gmail.com', role: 'author', institution: 'ASR International Research Group', phone: '+91 9515207724' }
                 ]).map((author) => (

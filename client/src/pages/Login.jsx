@@ -102,7 +102,7 @@ const Login = () => {
       } catch (e) {}
 
       localStorage.setItem('asr_author_user', JSON.stringify({
-        email: res.user?.email || 'admin@asracademicresearch.com',
+        email: res.user?.email || 'asrpublicationteam@gmail.com',
         name: res.user?.fullName || 'Chief Editorial Administrator',
         token: res.token,
         role: res.user?.role || 'admin',
@@ -321,7 +321,7 @@ const Login = () => {
                           type="text"
                           value={adminUsername}
                           onChange={(e) => setAdminUsername(e.target.value)}
-                          placeholder="admin@asracademicresearch.com"
+                          placeholder="asrpublicationteam@gmail.com"
                           required
                           disabled={isSubmitting}
                         />

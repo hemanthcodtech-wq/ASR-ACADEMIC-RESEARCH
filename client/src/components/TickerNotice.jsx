@@ -6,7 +6,6 @@ const TickerNotice = () => {
   return (
     <div className="asr-ticker-container" role="region" aria-label="Important Announcement Notice">
       <div className="asr-ticker-badge">
-        <span className="asr-ticker-pulse"></span>
         <AlertTriangle size={14} className="asr-ticker-badge-icon" />
         <span className="asr-ticker-badge-text">IMPORTANT NOTICE</span>
       </div>

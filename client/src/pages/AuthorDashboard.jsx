@@ -82,11 +82,27 @@ const AuthorDashboard = () => {
     }
   }, []);
 
-  const handleDownload = (doc) => {
+  const handleDownload = async (doc) => {
     const docName = doc.document_name || doc.name || 'Document.pdf';
     setDownloadSuccess(`Downloading "${docName}" with verified security token...`);
     if (doc.file_url) {
-      window.open(doc.file_url, '_blank');
+      try {
+        const response = await fetch(doc.file_url);
+        const blob = await response.blob();
+        const blobUrl = window.URL.createObjectURL(blob);
+        const link = document.createElement('a');
+        link.href = blobUrl;
+        link.download = docName;
+        document.body.appendChild(link);
+        link.click();
+        link.remove();
+        window.URL.revokeObjectURL(blobUrl);
+      } catch (err) {
+        const attachmentUrl = doc.file_url.includes('/upload/')
+          ? doc.file_url.replace('/upload/', '/upload/fl_attachment/')
+          : doc.file_url;
+        window.open(attachmentUrl, '_blank');
+      }
     }
     setTimeout(() => {
       setDownloadSuccess('');

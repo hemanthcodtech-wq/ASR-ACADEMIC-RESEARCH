@@ -64,12 +64,28 @@ const DocumentDownloadPage = () => {
   // Filter documents directly from the database for the active paper
   const currentPaperDocs = documents.filter(d => d.paper_id === selectedId);
 
-  const handleDownload = (doc) => {
+  const handleDownload = async (doc) => {
     const docName = doc.document_name || doc.name || 'Document.pdf';
-    setDownloadAlert(`Preparing "${docName}" with cryptographic checksum verification...`);
+    setDownloadAlert(`Downloading "${docName}" with cryptographic checksum verification...`);
     if (doc.file_url) {
-      window.open(doc.file_url, '_blank');
-      setDownloadAlert(`✓ File "${docName}" opened / downloaded securely.`);
+      try {
+        const response = await fetch(doc.file_url);
+        const blob = await response.blob();
+        const blobUrl = window.URL.createObjectURL(blob);
+        const link = document.createElement('a');
+        link.href = blobUrl;
+        link.download = docName;
+        document.body.appendChild(link);
+        link.click();
+        link.remove();
+        window.URL.revokeObjectURL(blobUrl);
+      } catch (err) {
+        const attachmentUrl = doc.file_url.includes('/upload/')
+          ? doc.file_url.replace('/upload/', '/upload/fl_attachment/')
+          : doc.file_url;
+        window.open(attachmentUrl, '_blank');
+      }
+      setDownloadAlert(`✓ File "${docName}" downloaded securely.`);
       setTimeout(() => setDownloadAlert(''), 4000);
     } else {
       setTimeout(() => {

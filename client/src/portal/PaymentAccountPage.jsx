@@ -117,7 +117,7 @@ const PaymentAccountPage = () => {
             )}
 
             {/* 2-Column Ledger Layout */}
-            <div className="portal-details-grid">
+            <div className="portal-details-grid" style={{ gridTemplateColumns: '1fr' }}>
               
               {/* Left Column: Active Invoice Summary */}
               <div className="portal-specs-column">
@@ -193,13 +193,13 @@ const PaymentAccountPage = () => {
                       <div className="invoice-download-cta-box">
                         <div>
                           <strong>Need Invoice for University Reimbursement?</strong>
-                          <p>Download our official signed invoice containing GST registration and institution tax details.</p>
+                          <p>Download our official signed invoice.</p>
                         </div>
                         <button 
                           onClick={handleDownloadInvoice}
                           className="btn-download-tax-invoice"
                         >
-                          <Download size={16} /> Download Tax Invoice (PDF)
+                          <Download size={16} /> Download Official Invoice (PDF)
                         </button>
                       </div>
 
@@ -270,37 +270,6 @@ const PaymentAccountPage = () => {
                       </span>
                     </div>
                   )}
-
-                </div>
-              </div>
-
-              {/* Right Column: Payment Instructions & Bank Transfer Info */}
-              <div className="portal-notes-column">
-                <div className="portal-content-card">
-                  <div className="card-top-header">
-                    <div className="header-with-icon">
-                      <CreditCard size={18} className="text-accent" />
-                      <h3>Bank Transfer Instructions (NEFT / RTGS / UPI)</h3>
-                    </div>
-                  </div>
-
-                  <p className="card-desc-text">
-                    Use the following verified institutional bank accounts for manuscript publication processing charges:
-                  </p>
-
-                  <div style={{ background: '#f8fafc', border: '1px solid #e2e8f0', borderRadius: '10px', padding: '16px', display: 'flex', flexDirection: 'column', gap: '8px', fontSize: '13px' }}>
-                    <div><strong>Account Name:</strong> ASR Academic Research Solutions</div>
-                    <div><strong>Bank:</strong> HDFC Bank Ltd.</div>
-                    <div><strong>Account No:</strong> 50200084920192</div>
-                    <div><strong>IFSC Code:</strong> HDFC0001290</div>
-                    <div><strong>Branch:</strong> Bengaluru Regional Hub</div>
-                    <div><strong>UPI ID:</strong> asracademic@hdfcbank</div>
-                  </div>
-
-                  <div style={{ marginTop: '16px', display: 'flex', alignItems: 'center', gap: '8px', fontSize: '12px', color: '#16a34a', background: '#f0fdf4', padding: '10px', borderRadius: '8px', border: '1px solid #bbf7d0' }}>
-                    <ShieldCheck size={18} />
-                    <span>Always quote your Paper ID (<strong>{currentPaper.id}</strong>) in transaction remarks for instant verification.</span>
-                  </div>
 
                 </div>
               </div>

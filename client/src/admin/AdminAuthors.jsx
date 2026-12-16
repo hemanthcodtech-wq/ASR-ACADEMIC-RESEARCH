@@ -7,6 +7,7 @@ const AdminAuthors = () => {
   const [authors, setAuthors] = useState([]);
   const [search, setSearch] = useState('');
   const [showModal, setShowModal] = useState(false);
+  const [editingAuthorId, setEditingAuthorId] = useState(null);
   const [successMsg, setSuccessMsg] = useState('');
   const [errorMsg, setErrorMsg] = useState('');
 
@@ -51,10 +52,17 @@ const AdminAuthors = () => {
     }
 
     const token = getAuthToken();
-    const res = await api.createAuthorProfile(token, formData);
+    const res = editingAuthorId
+      ? await api.updateAuthorProfile(token, editingAuthorId, formData)
+      : await api.createAuthorProfile(token, formData);
     if (res && res.success) {
-      setSuccessMsg(`Author "${res.author.full_name}" registered successfully!`);
+      setSuccessMsg(
+        editingAuthorId
+          ? `Author "${res.author.full_name}" updated successfully!`
+          : `Author "${res.author.full_name}" registered successfully!`
+      );
       setShowModal(false);
+      setEditingAuthorId(null);
       setFormData({
         full_name: '',
         email: '',
@@ -136,6 +144,7 @@ const AdminAuthors = () => {
                 <th style={{ padding: '12px 16px', fontWeight: 700, color: '#475569' }}>Role</th>
                 <th style={{ padding: '12px 16px', fontWeight: 700, color: '#475569' }}>Affiliation / University</th>
                 <th style={{ padding: '12px 16px', fontWeight: 700, color: '#475569' }}>Contact</th>
+                <th style={{ padding: '12px 16px', fontWeight: 700, color: '#475569' }}>Action</th>
               </tr>
             </thead>
             <tbody>
@@ -163,6 +172,37 @@ const AdminAuthors = () => {
                   </td>
                   <td style={{ padding: '14px 16px', color: '#475569' }}>{author.institution || 'Academic Researcher'}</td>
                   <td style={{ padding: '14px 16px', color: '#334155' }}>{author.phone || '+91 9515207724'}</td>
+                  <td style={{ padding: '14px 16px' }}>
+                    <button
+                      type="button"
+                      onClick={() => {
+                        setEditingAuthorId(author.id);
+                        setFormData({
+                          full_name: author.full_name || '',
+                          email: author.email || '',
+                          username: author.username || '',
+                          password: 'AuthorPassword123!',
+                          institution: author.institution || '',
+                          phone: author.phone || '',
+                          role: author.role || 'author'
+                        });
+                        setErrorMsg('');
+                        setShowModal(true);
+                      }}
+                      style={{
+                        background: '#eff6ff',
+                        color: '#2563eb',
+                        border: '1px solid #bfdbfe',
+                        padding: '5px 12px',
+                        borderRadius: '6px',
+                        fontSize: '12px',
+                        fontWeight: 700,
+                        cursor: 'pointer'
+                      }}
+                    >
+                      Edit
+                    </button>
+                  </td>
                 </tr>
               ))}
             </tbody>
