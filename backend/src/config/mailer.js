@@ -90,7 +90,7 @@ const sendOtpEmail = async (toEmail, otpCode, authorName = 'Author') => {
   if (isEmailConfigured && transporter) {
     try {
       const info = await transporter.sendMail({
-        from: process.env.SMTP_FROM || '"ASR Academic Research" <support@asracademicresearch.com>',
+        from: process.env.SMTP_FROM || '"ASR Academic Research Solutions" <support@asracademicresearch.com>',
         to: toEmail,
         subject,
         html: htmlContent
@@ -113,10 +113,11 @@ const sendOtpEmail = async (toEmail, otpCode, authorName = 'Author') => {
 const sendStatusUpdateEmail = async (toEmail, paperTitle, paperId, stageTitle, stageNumber) => {
   if (!isEmailConfigured || !transporter) return { success: false, mock: true };
 
+  const portalUrl = process.env.CLIENT_URL || 'https://asracademicresearch.com';
   const subject = `Status Update [${paperId}]: ${stageTitle}`;
   const htmlContent = `
     <div style="font-family: Arial, sans-serif; padding: 20px; color: #1e293b;">
-      <h2 style="color: #2563eb;">ASR Manuscript Status Update</h2>
+      <h2 style="color: #2563eb;">ASR Publications Department</h2>
       <p>Dear Author,</p>
       <p>Your manuscript has reached a new progression milestone:</p>
       <div style="background: #f1f5f9; padding: 16px; border-radius: 8px; margin: 16px 0;">
@@ -124,13 +125,13 @@ const sendStatusUpdateEmail = async (toEmail, paperTitle, paperId, stageTitle, s
         <strong>Title:</strong> ${paperTitle}<br>
         <strong>New Stage:</strong> Stage ${stageNumber}: ${stageTitle}
       </div>
-      <p>Please log in to your <a href="${process.env.CLIENT_URL || 'http://localhost:5173'}/login">ASR Author Tracking Portal</a> to view referee remarks, download proofs, or check next steps.</p>
+      <p>Please log in to your <a href="${portalUrl}/login" target="_blank" rel="noopener noreferrer">ASR Manuscript Tracking Portal</a> to view referee remarks, download proofs, or check next steps.</p>
     </div>
   `;
 
   try {
     const info = await transporter.sendMail({
-      from: process.env.SMTP_FROM || '"ASR Academic Research" <support@asracademicresearch.com>',
+      from: process.env.SMTP_FROM || '"ASR Academic Research Solutions" <support@asracademicresearch.com>',
       to: toEmail,
       subject,
       html: htmlContent

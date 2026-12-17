@@ -33,15 +33,7 @@ const AdminNewPaper = () => {
   // MULTI-AUTHOR ROW LIST FOR SINGLE ENTRY
   // ----------------------------------------------------
   const [authorRows, setAuthorRows] = useState([
-    { id: 1, name: 'Dr. Ashok Koujalagi', email: 'ashok.koujalagi@gmail.com', advance: 0, pending: 0 },
-    { id: 2, name: 'Sri rama Chandra', email: 'sriramachandra@gmail.com', advance: 0, pending: 0 },
-    { id: 3, name: 'Dr. B Srivani', email: 'b.srivani@gmail.com', advance: 5000, pending: 20000 },
-    { id: 4, name: 'Dr K Maheswari', email: 'k.maheswari@gmail.com', advance: 3000, pending: 22000 },
-    { id: 5, name: 'Mr. Rameh Kothapalli', email: 'rameh.k@gmail.com', advance: 0, pending: 0 },
-    { id: 6, name: 'Dr. N S R Phanindra Kumar', email: 'phanindra.kumar@gmail.com', advance: 0, pending: 0 },
-    { id: 7, name: 'Dr. Mukesh Soni', email: 'mukesh.soni@gmail.com', advance: 0, pending: 0 },
-    { id: 8, name: 'Dr. Nidal AlSaid', email: 'nidal.alsaid@gmail.com', advance: 0, pending: 0 },
-    { id: 9, name: 'Dr. CH M H Saibaba', email: 'chmh.saibaba@gmail.com', advance: 5000, pending: 20000 }
+    { id: 1, name: '', email: '', advance: 0, pending: 0 }
   ]);
 
   const addAuthorRow = () => {
@@ -84,8 +76,8 @@ const AdminNewPaper = () => {
 
   // Single Entry Form Data
   const [formData, setFormData] = useState({
-    title: 'Advanced Detection of Single-Morphing Attacks for Secure Facial Recognition Using Discriminative Feature Learning and Similarity Analysis in Identity Verification Systems',
-    target_journal: 'Energy Conversion and Management (Elsevier)',
+    title: '',
+    target_journal: '',
     indexing_tier: 'SCI / SCIE / - Q1/Q2',
     status: 'Submitted',
     assigned_coordinator: 'Dr. Rajesh K. (Senior Publication Lead)',

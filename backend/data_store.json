@@ -44,7 +44,7 @@
   "authors": [
     {
       "id": 1,
-      "email": "asrpublicationteam@gmail.com",
+      "email": "admin@asracademicresearch.com",
       "full_name": "Chief Editorial Administrator",
       "role": "admin",
       "phone": "+91 9515207724",
@@ -320,6 +320,106 @@
     }
   ],
   "papers": [
+    {
+      "id": "ASR-2026-329",
+      "title": "Identity Verification Systems",
+      "primary_author_email": "askoujalagi@gmail.com",
+      "target_journal": "Energy Conversion and Management (Elsevier)",
+      "indexing_tier": "SCI / SCIE / - Q1/Q2",
+      "status": "Submitted",
+      "stage_number": 4,
+      "submission_date": "2026-12-16T18:30:00.000Z",
+      "expected_decision_date": null,
+      "assigned_department": "Editorial Intake & Review Cell",
+      "assigned_coordinator": "Dr. Rajesh K. (Senior Publication Lead)",
+      "coordinator_phone": "+91 9515207724",
+      "author_positions": "1. ashok",
+      "co_authors": "",
+      "abstract_text": "",
+      "next_step_action": "Manuscript status: Submitted in Energy Conversion and Management (Elsevier). Tracking active on ASR ManuTrack.",
+      "created_at": "2026-12-17T13:16:39.105Z",
+      "updated_at": "2026-12-17T13:16:39.105Z",
+      "stage_title": "Submitted",
+      "total_amount": "7000.00",
+      "paid_amount": "5000.00",
+      "services": [],
+      "author_ledger": null
+    },
+    {
+      "id": "ASR-2026-374",
+      "title": "Attacks for Secure Facial Recognition Using Discriminative Feature Learning and Similarity Analysis in Identity Verification Systems",
+      "primary_author_email": "asrpublicationteam@gmail.com",
+      "target_journal": "Energy Conversion and Management (Elsevier)",
+      "indexing_tier": "SCI / SCIE / - Q1/Q2",
+      "status": "Under Review",
+      "stage_number": 5,
+      "submission_date": "2026-12-16T18:30:00.000Z",
+      "expected_decision_date": null,
+      "assigned_department": "Editorial Intake & Review Cell",
+      "assigned_coordinator": "Dr. Rajesh K. (Senior Publication Lead)",
+      "coordinator_phone": "+91 9515207724",
+      "author_positions": "1. Publications Department",
+      "co_authors": "",
+      "abstract_text": "",
+      "next_step_action": "Manuscript status: Under Review in Energy Conversion and Management (Elsevier). Tracking active on ASR ManuTrack.",
+      "created_at": "2026-12-17T08:28:42.412Z",
+      "updated_at": "2026-12-17T08:28:42.412Z",
+      "stage_title": "Under Review",
+      "total_amount": "25000.00",
+      "paid_amount": "5000.00",
+      "services": [],
+      "author_ledger": null
+    },
+    {
+      "id": "ASR-2026-824",
+      "title": "Advanced Detection of Single-Morphing Attacks for Secure Facial Recognition Using Discriminative Feature Learning and Similarity Analysis in Identity Verification Systems",
+      "primary_author_email": "asrpublicationteam@gmail.com",
+      "target_journal": "Energy Conversion and Management (Elsevier)",
+      "indexing_tier": "SCI / SCIE / - Q1/Q2",
+      "status": "Submitted",
+      "stage_number": 4,
+      "submission_date": "2026-12-16T18:30:00.000Z",
+      "expected_decision_date": null,
+      "assigned_department": "Editorial Intake & Review Cell",
+      "assigned_coordinator": "Dr. Rajesh K. (Senior Publication Lead)",
+      "coordinator_phone": "+91 9515207724",
+      "author_positions": "1. Publications Departemnt",
+      "co_authors": "",
+      "abstract_text": "",
+      "next_step_action": "Manuscript status: Submitted in Energy Conversion and Management (Elsevier). Tracking active on ASR ManuTrack.",
+      "created_at": "2026-12-17T08:27:29.598Z",
+      "updated_at": "2026-12-17T08:27:29.598Z",
+      "stage_title": "Submitted",
+      "total_amount": "7.00",
+      "paid_amount": "3.00",
+      "services": [],
+      "author_ledger": null
+    },
+    {
+      "id": "ASR-2026-990",
+      "title": "Cloud computing and AI",
+      "primary_author_email": "asrpublicationteam@gmail.com",
+      "target_journal": "Energy Conversion and Management (Elsevier)",
+      "indexing_tier": "SCI / SCIE / - Q1/Q2",
+      "status": "Submitted",
+      "stage_number": 4,
+      "submission_date": "2026-12-16T18:30:00.000Z",
+      "expected_decision_date": null,
+      "assigned_department": "Editorial Intake & Review Cell",
+      "assigned_coordinator": "Dr. Rajesh K. (Senior Publication Lead)",
+      "coordinator_phone": "+91 9515207724",
+      "author_positions": "1. pulications department",
+      "co_authors": "",
+      "abstract_text": "",
+      "next_step_action": "Manuscript status: Submitted in Energy Conversion and Management (Elsevier). Tracking active on ASR ManuTrack.",
+      "created_at": "2026-12-17T08:25:29.294Z",
+      "updated_at": "2026-12-17T08:25:29.294Z",
+      "stage_title": "Submitted",
+      "total_amount": "30000.00",
+      "paid_amount": "5000.00",
+      "services": [],
+      "author_ledger": null
+    },
     {
       "id": "ASR-2026-290",
       "title": "Identity Verification Systems",
@@ -698,7 +798,7 @@
     {
       "id": "ASR-2026-909",
       "title": "computer & AI",
-      "primary_author_email": "asrpublicationteam@gmail.com",
+      "primary_author_email": "admin@asracademicresearch.com",
       "target_journal": "Energy Conversion and Management (Elsevier)",
       "indexing_tier": "SCI / SCIE (Q1) • Scopus Indexed",
       "status": "Paper Registered",
@@ -832,7 +932,7 @@
     },
     {
       "id": 8,
-      "author_email": "asrpublicationteam@gmail.com",
+      "author_email": "admin@asracademicresearch.com",
       "paper_id": "ASR-2026-909",
       "role_in_paper": "First Author",
       "added_at": "2026-11-09T05:36:43.367Z",
@@ -843,6 +943,210 @@
     }
   ],
   "documents": [
+    {
+      "id": 45,
+      "paper_id": "ASR-2026-329",
+      "document_name": "74cf25cd6bc2c607c3e099a1803dfce5.jpg",
+      "document_category": "Submission Confirmation Proof",
+      "file_url": "https://res.cloudinary.com/csujnj31/image/upload/v1797513406/asr_papers/ASR-2026-329/ebznc2xjo83yoq9r2p3r.jpg",
+      "file_size": "0.07 MB",
+      "mime_type": "application/pdf",
+      "uploaded_at": "2026-12-17T13:16:46.885Z",
+      "is_verified": true,
+      "is_cloudinary": true
+    },
+    {
+      "id": 44,
+      "paper_id": "ASR-2026-329",
+      "document_name": "65a36a348dacbd76b4a59ba4e454a43f (1).jpg",
+      "document_category": "Submission Confirmation Proof",
+      "file_url": "https://res.cloudinary.com/csujnj31/image/upload/v1797513404/asr_papers/ASR-2026-329/r9t2sknwaqr05e1d7m9g.jpg",
+      "file_size": "0.10 MB",
+      "mime_type": "application/pdf",
+      "uploaded_at": "2026-12-17T13:16:45.216Z",
+      "is_verified": true,
+      "is_cloudinary": true
+    },
+    {
+      "id": 43,
+      "paper_id": "ASR-2026-329",
+      "document_name": "9f4d85805fd16a61b3ae9b46d9103cbb (1).jpg",
+      "document_category": "Submission Confirmation Proof",
+      "file_url": "https://res.cloudinary.com/csujnj31/image/upload/v1797513403/asr_papers/ASR-2026-329/ekx3wsh38jyawyygybd2.jpg",
+      "file_size": "0.16 MB",
+      "mime_type": "application/pdf",
+      "uploaded_at": "2026-12-17T13:16:43.595Z",
+      "is_verified": true,
+      "is_cloudinary": true
+    },
+    {
+      "id": 42,
+      "paper_id": "ASR-2026-329",
+      "document_name": "9d2de35854daec62fc63ecebf8beab95.jpg",
+      "document_category": "Submission Confirmation Proof",
+      "file_url": "https://res.cloudinary.com/csujnj31/image/upload/v1797513401/asr_papers/ASR-2026-329/rdmbsu4sna6e995e7dx8.jpg",
+      "file_size": "0.16 MB",
+      "mime_type": "application/pdf",
+      "uploaded_at": "2026-12-17T13:16:41.825Z",
+      "is_verified": true,
+      "is_cloudinary": true
+    },
+    {
+      "id": 41,
+      "paper_id": "ASR-2026-374",
+      "document_name": "74cf25cd6bc2c607c3e099a1803dfce5.jpg",
+      "document_category": "Submission Confirmation Proof",
+      "file_url": "https://res.cloudinary.com/csujnj31/image/upload/v1797496129/asr_papers/ASR-2026-374/gosxhcgscxl1ujttm7fv.jpg",
+      "file_size": "0.07 MB",
+      "mime_type": "application/pdf",
+      "uploaded_at": "2026-12-17T08:28:50.281Z",
+      "is_verified": true,
+      "is_cloudinary": true
+    },
+    {
+      "id": 40,
+      "paper_id": "ASR-2026-374",
+      "document_name": "65a36a348dacbd76b4a59ba4e454a43f (1).jpg",
+      "document_category": "Submission Confirmation Proof",
+      "file_url": "https://res.cloudinary.com/csujnj31/image/upload/v1797496127/asr_papers/ASR-2026-374/wkwtnuxyiofm9sddoocq.jpg",
+      "file_size": "0.10 MB",
+      "mime_type": "application/pdf",
+      "uploaded_at": "2026-12-17T08:28:48.265Z",
+      "is_verified": true,
+      "is_cloudinary": true
+    },
+    {
+      "id": 39,
+      "paper_id": "ASR-2026-374",
+      "document_name": "9f4d85805fd16a61b3ae9b46d9103cbb (1).jpg",
+      "document_category": "Submission Confirmation Proof",
+      "file_url": "https://res.cloudinary.com/csujnj31/image/upload/v1797496125/asr_papers/ASR-2026-374/vque0vq9d8trqoktlnxn.jpg",
+      "file_size": "0.16 MB",
+      "mime_type": "application/pdf",
+      "uploaded_at": "2026-12-17T08:28:46.523Z",
+      "is_verified": true,
+      "is_cloudinary": true
+    },
+    {
+      "id": 38,
+      "paper_id": "ASR-2026-374",
+      "document_name": "9d2de35854daec62fc63ecebf8beab95.jpg",
+      "document_category": "Submission Confirmation Proof",
+      "file_url": "https://res.cloudinary.com/csujnj31/image/upload/v1797496124/asr_papers/ASR-2026-374/s65vb7bofek9q8k0wjle.jpg",
+      "file_size": "0.16 MB",
+      "mime_type": "application/pdf",
+      "uploaded_at": "2026-12-17T08:28:44.988Z",
+      "is_verified": true,
+      "is_cloudinary": true
+    },
+    {
+      "id": 37,
+      "paper_id": "ASR-2026-824",
+      "document_name": "d253bd7a8191f69a8724e9af24d83036.jpg",
+      "document_category": "Submission Confirmation Proof",
+      "file_url": "https://res.cloudinary.com/csujnj31/image/upload/v1797496054/asr_papers/ASR-2026-824/vuupdrcefgkvlylk78cv.jpg",
+      "file_size": "0.13 MB",
+      "mime_type": "application/pdf",
+      "uploaded_at": "2026-12-17T08:27:35.356Z",
+      "is_verified": true,
+      "is_cloudinary": true
+    },
+    {
+      "id": 36,
+      "paper_id": "ASR-2026-824",
+      "document_name": "d06c35e87955f6b7ebffee54578e7799.jpg",
+      "document_category": "Submission Confirmation Proof",
+      "file_url": "https://res.cloudinary.com/csujnj31/image/upload/v1797496053/asr_papers/ASR-2026-824/sqti3idyxaqfc8ac82yo.jpg",
+      "file_size": "0.15 MB",
+      "mime_type": "application/pdf",
+      "uploaded_at": "2026-12-17T08:27:33.799Z",
+      "is_verified": true,
+      "is_cloudinary": true
+    },
+    {
+      "id": 35,
+      "paper_id": "ASR-2026-824",
+      "document_name": "d1b25c2a208fdd4c1c7ae02c0d9a017c.jpg",
+      "document_category": "Submission Confirmation Proof",
+      "file_url": "https://res.cloudinary.com/csujnj31/image/upload/v1797496051/asr_papers/ASR-2026-824/ftitygofnjjrpe3qbhrt.jpg",
+      "file_size": "0.11 MB",
+      "mime_type": "application/pdf",
+      "uploaded_at": "2026-12-17T08:27:32.146Z",
+      "is_verified": true,
+      "is_cloudinary": true
+    },
+    {
+      "id": 34,
+      "paper_id": "ASR-2026-990",
+      "document_name": "65a36a348dacbd76b4a59ba4e454a43f (1).jpg",
+      "document_category": "Submission Confirmation Proof",
+      "file_url": "https://res.cloudinary.com/csujnj31/image/upload/v1797495942/asr_papers/ASR-2026-990/pevfbvchshec955my70k.jpg",
+      "file_size": "0.10 MB",
+      "mime_type": "application/pdf",
+      "uploaded_at": "2026-12-17T08:25:43.015Z",
+      "is_verified": true,
+      "is_cloudinary": true
+    },
+    {
+      "id": 33,
+      "paper_id": "ASR-2026-990",
+      "document_name": "9f4d85805fd16a61b3ae9b46d9103cbb (1).jpg",
+      "document_category": "Submission Confirmation Proof",
+      "file_url": "https://res.cloudinary.com/csujnj31/image/upload/v1797495940/asr_papers/ASR-2026-990/dsaesgfzdcjgxzxr5h5b.jpg",
+      "file_size": "0.16 MB",
+      "mime_type": "application/pdf",
+      "uploaded_at": "2026-12-17T08:25:40.973Z",
+      "is_verified": true,
+      "is_cloudinary": true
+    },
+    {
+      "id": 32,
+      "paper_id": "ASR-2026-990",
+      "document_name": "9d2de35854daec62fc63ecebf8beab95.jpg",
+      "document_category": "Submission Confirmation Proof",
+      "file_url": "https://res.cloudinary.com/csujnj31/image/upload/v1797495937/asr_papers/ASR-2026-990/bqelzsi6djf5ldati12p.jpg",
+      "file_size": "0.16 MB",
+      "mime_type": "application/pdf",
+      "uploaded_at": "2026-12-17T08:25:38.898Z",
+      "is_verified": true,
+      "is_cloudinary": true
+    },
+    {
+      "id": 31,
+      "paper_id": "ASR-2026-990",
+      "document_name": "5ad1310e0bcde757fb9bd66171e5663c.jpg",
+      "document_category": "Submission Confirmation Proof",
+      "file_url": "https://res.cloudinary.com/csujnj31/image/upload/v1797495935/asr_papers/ASR-2026-990/lqth6nrzpk6enikwhlhi.jpg",
+      "file_size": "0.15 MB",
+      "mime_type": "application/pdf",
+      "uploaded_at": "2026-12-17T08:25:36.279Z",
+      "is_verified": true,
+      "is_cloudinary": true
+    },
+    {
+      "id": 30,
+      "paper_id": "ASR-2026-990",
+      "document_name": "5a7c382306e2400b48acf6e72e997fb2.jpg",
+      "document_category": "Submission Confirmation Proof",
+      "file_url": "https://res.cloudinary.com/csujnj31/image/upload/v1797495933/asr_papers/ASR-2026-990/nlku2bxibhrbhhfsw8qf.jpg",
+      "file_size": "0.35 MB",
+      "mime_type": "application/pdf",
+      "uploaded_at": "2026-12-17T08:25:34.270Z",
+      "is_verified": true,
+      "is_cloudinary": true
+    },
+    {
+      "id": 29,
+      "paper_id": "ASR-2026-990",
+      "document_name": "3fea14120e6e9f472dac36c643eab23e.jpg",
+      "document_category": "Submission Confirmation Proof",
+      "file_url": "https://res.cloudinary.com/csujnj31/image/upload/v1797495931/asr_papers/ASR-2026-990/mbreums1id5hiztisagb.jpg",
+      "file_size": "0.10 MB",
+      "mime_type": "application/pdf",
+      "uploaded_at": "2026-12-17T08:25:31.802Z",
+      "is_verified": true,
+      "is_cloudinary": true
+    },
     {
       "id": 28,
       "paper_id": "ASR-2026-290",
@@ -1061,6 +1365,114 @@
     }
   ],
   "payments": [
+    {
+      "id": 35,
+      "paper_id": "ASR-2026-329",
+      "author_email": "askoujalagi@gmail.com",
+      "invoice_number": "INV-ASR-2026-4730",
+      "total_amount": "7000.00",
+      "amount_paid": "5000.00",
+      "currency": "INR",
+      "payment_status": "Partial",
+      "payment_method": "NEFT / Net Banking",
+      "transaction_ref": "UTR-13399224",
+      "invoice_url": null,
+      "receipt_url": null,
+      "due_date": "2027-01-15T18:30:00.000Z",
+      "paid_at": null,
+      "created_at": "2026-12-17T13:16:39.327Z",
+      "transactions": [
+        {
+          "id": "tx_1797513399224_excel",
+          "amount": 5000,
+          "method": "NEFT / Net Banking",
+          "timestamp": "2026-12-17T13:16:39.224Z",
+          "transaction_ref": "UTR-13399224"
+        }
+      ],
+      "services": []
+    },
+    {
+      "id": 34,
+      "paper_id": "ASR-2026-374",
+      "author_email": "asrpublicationteam@gmail.com",
+      "invoice_number": "INV-ASR-2026-6428",
+      "total_amount": "25000.00",
+      "amount_paid": "5000.00",
+      "currency": "INR",
+      "payment_status": "Partial",
+      "payment_method": "NEFT / Net Banking",
+      "transaction_ref": "UTR-96122527",
+      "invoice_url": null,
+      "receipt_url": null,
+      "due_date": "2027-01-15T18:30:00.000Z",
+      "paid_at": null,
+      "created_at": "2026-12-17T08:28:42.642Z",
+      "transactions": [
+        {
+          "id": "tx_1797496122527_excel",
+          "amount": 5000,
+          "method": "NEFT / Net Banking",
+          "timestamp": "2026-12-17T08:28:42.527Z",
+          "transaction_ref": "UTR-96122527"
+        }
+      ],
+      "services": []
+    },
+    {
+      "id": 33,
+      "paper_id": "ASR-2026-824",
+      "author_email": "asrpublicationteam@gmail.com",
+      "invoice_number": "INV-ASR-2026-6211",
+      "total_amount": "7.00",
+      "amount_paid": "3.00",
+      "currency": "INR",
+      "payment_status": "Partial",
+      "payment_method": "NEFT / Net Banking",
+      "transaction_ref": "UTR-96049703",
+      "invoice_url": null,
+      "receipt_url": null,
+      "due_date": "2027-01-15T18:30:00.000Z",
+      "paid_at": null,
+      "created_at": "2026-12-17T08:27:29.819Z",
+      "transactions": [
+        {
+          "id": "tx_1797496049703_excel",
+          "amount": 3,
+          "method": "NEFT / Net Banking",
+          "timestamp": "2026-12-17T08:27:29.703Z",
+          "transaction_ref": "UTR-96049703"
+        }
+      ],
+      "services": []
+    },
+    {
+      "id": 32,
+      "paper_id": "ASR-2026-990",
+      "author_email": "asrpublicationteam@gmail.com",
+      "invoice_number": "INV-ASR-2026-1693",
+      "total_amount": "30000.00",
+      "amount_paid": "5000.00",
+      "currency": "INR",
+      "payment_status": "Partial",
+      "payment_method": "NEFT / Net Banking",
+      "transaction_ref": "UTR-95929414",
+      "invoice_url": null,
+      "receipt_url": null,
+      "due_date": "2027-01-15T18:30:00.000Z",
+      "paid_at": null,
+      "created_at": "2026-12-17T08:25:29.530Z",
+      "transactions": [
+        {
+          "id": "tx_1797495929414_excel",
+          "amount": 5000,
+          "method": "NEFT / Net Banking",
+          "timestamp": "2026-12-17T08:25:29.414Z",
+          "transaction_ref": "UTR-95929414"
+        }
+      ],
+      "services": []
+    },
     {
       "id": 27,
       "paper_id": "ASR-2026-290",
@@ -1403,7 +1815,7 @@
     {
       "id": 6,
       "paper_id": "ASR-2026-909",
-      "author_email": "asrpublicationteam@gmail.com",
+      "author_email": "admin@asracademicresearch.com",
       "invoice_number": "INV-ASR-2026-7657",
       "total_amount": "177000.00",
       "amount_paid": "0.00",
@@ -1509,6 +1921,50 @@
     }
   ],
   "notifications": [
+    {
+      "id": 75,
+      "recipient_email": "askoujalagi@gmail.com",
+      "paper_id": "ASR-2026-329",
+      "title": "Manuscript \"Identity Verification Systems...\" Mapped",
+      "message": "Your manuscript \"Identity Verification Systems\" is registered on ASR ManuTrack (Status: Submitted). Your individual fee: Adv Paid ₹5,000, Pending ₹2,000.",
+      "category": "system",
+      "is_read": false,
+      "email_dispatched": true,
+      "created_at": "2026-12-17T13:16:39.575Z"
+    },
+    {
+      "id": 74,
+      "recipient_email": "asrpublicationteam@gmail.com",
+      "paper_id": "ASR-2026-374",
+      "title": "Manuscript \"Attacks for Secure Facial Recognition Us...\" Mapped",
+      "message": "Your manuscript \"Attacks for Secure Facial Recognition Using Discriminative Feature Learning and Similarity Analysis in Identity Verification Systems\" is registered on ASR ManuTrack (Status: Under Review). Your individual fee: Adv Paid ₹5,000, Pending ₹20,000.",
+      "category": "system",
+      "is_read": false,
+      "email_dispatched": true,
+      "created_at": "2026-12-17T08:28:42.899Z"
+    },
+    {
+      "id": 73,
+      "recipient_email": "asrpublicationteam@gmail.com",
+      "paper_id": "ASR-2026-824",
+      "title": "Manuscript \"Advanced Detection of Single-Morphing At...\" Mapped",
+      "message": "Your manuscript \"Advanced Detection of Single-Morphing Attacks for Secure Facial Recognition Using Discriminative Feature Learning and Similarity Analysis in Identity Verification Systems\" is registered on ASR ManuTrack (Status: Submitted). Your individual fee: Adv Paid ₹3, Pending ₹4.",
+      "category": "system",
+      "is_read": false,
+      "email_dispatched": true,
+      "created_at": "2026-12-17T08:27:30.041Z"
+    },
+    {
+      "id": 72,
+      "recipient_email": "asrpublicationteam@gmail.com",
+      "paper_id": "ASR-2026-990",
+      "title": "Manuscript \"Cloud computing and AI...\" Mapped",
+      "message": "Your manuscript \"Cloud computing and AI\" is registered on ASR ManuTrack (Status: Submitted). Your individual fee: Adv Paid ₹5,000, Pending ₹25,000.",
+      "category": "system",
+      "is_read": false,
+      "email_dispatched": true,
+      "created_at": "2026-12-17T08:25:29.769Z"
+    },
     {
       "id": 71,
       "recipient_email": "asrpublicationteam@gmail.com",
@@ -2072,7 +2528,7 @@
     },
     {
       "id": 7,
-      "recipient_email": "asrpublicationteam@gmail.com",
+      "recipient_email": "admin@asracademicresearch.com",
       "paper_id": "ASR-2026-909",
       "title": "Manuscript Successfully Registered",
       "message": "Your manuscript \"computer & AI\" has been registered with Tracking ID: ASR-2026-909. Invoice generated: Total ₹1,77,000, Paid ₹0.",
@@ -2139,8 +2595,176 @@
   ],
   "auditLogs": [
     {
-      "id": 44,
+      "id": 65,
       "author_email": "asrpublicationteam@gmail.com",
+      "action": "DOCUMENT_UPLOAD",
+      "details": "Uploaded 74cf25cd6bc2c607c3e099a1803dfce5.jpg to Cloudinary for ASR-2026-329",
+      "ip_address": null,
+      "created_at": "2026-12-17T13:16:47.102Z"
+    },
+    {
+      "id": 64,
+      "author_email": "asrpublicationteam@gmail.com",
+      "action": "DOCUMENT_UPLOAD",
+      "details": "Uploaded 65a36a348dacbd76b4a59ba4e454a43f (1).jpg to Cloudinary for ASR-2026-329",
+      "ip_address": null,
+      "created_at": "2026-12-17T13:16:45.434Z"
+    },
+    {
+      "id": 63,
+      "author_email": "asrpublicationteam@gmail.com",
+      "action": "DOCUMENT_UPLOAD",
+      "details": "Uploaded 9f4d85805fd16a61b3ae9b46d9103cbb (1).jpg to Cloudinary for ASR-2026-329",
+      "ip_address": null,
+      "created_at": "2026-12-17T13:16:43.813Z"
+    },
+    {
+      "id": 62,
+      "author_email": "asrpublicationteam@gmail.com",
+      "action": "DOCUMENT_UPLOAD",
+      "details": "Uploaded 9d2de35854daec62fc63ecebf8beab95.jpg to Cloudinary for ASR-2026-329",
+      "ip_address": null,
+      "created_at": "2026-12-17T13:16:42.045Z"
+    },
+    {
+      "id": 61,
+      "author_email": "asrpublicationteam@gmail.com",
+      "action": "BULK_EXCEL_IMPORT",
+      "details": "Imported 1 manuscripts with multi-author ledgers via Excel on ASR ManuTrack",
+      "ip_address": null,
+      "created_at": "2026-12-17T13:16:39.797Z"
+    },
+    {
+      "id": 60,
+      "author_email": "admin@asracademicresearch.com",
+      "action": "DOCUMENT_UPLOAD",
+      "details": "Uploaded 74cf25cd6bc2c607c3e099a1803dfce5.jpg to Cloudinary for ASR-2026-374",
+      "ip_address": null,
+      "created_at": "2026-12-17T08:28:50.510Z"
+    },
+    {
+      "id": 59,
+      "author_email": "admin@asracademicresearch.com",
+      "action": "DOCUMENT_UPLOAD",
+      "details": "Uploaded 65a36a348dacbd76b4a59ba4e454a43f (1).jpg to Cloudinary for ASR-2026-374",
+      "ip_address": null,
+      "created_at": "2026-12-17T08:28:48.495Z"
+    },
+    {
+      "id": 58,
+      "author_email": "admin@asracademicresearch.com",
+      "action": "DOCUMENT_UPLOAD",
+      "details": "Uploaded 9f4d85805fd16a61b3ae9b46d9103cbb (1).jpg to Cloudinary for ASR-2026-374",
+      "ip_address": null,
+      "created_at": "2026-12-17T08:28:46.753Z"
+    },
+    {
+      "id": 57,
+      "author_email": "admin@asracademicresearch.com",
+      "action": "DOCUMENT_UPLOAD",
+      "details": "Uploaded 9d2de35854daec62fc63ecebf8beab95.jpg to Cloudinary for ASR-2026-374",
+      "ip_address": null,
+      "created_at": "2026-12-17T08:28:45.218Z"
+    },
+    {
+      "id": 56,
+      "author_email": "admin@asracademicresearch.com",
+      "action": "BULK_EXCEL_IMPORT",
+      "details": "Imported 1 manuscripts with multi-author ledgers via Excel on ASR ManuTrack",
+      "ip_address": null,
+      "created_at": "2026-12-17T08:28:43.130Z"
+    },
+    {
+      "id": 55,
+      "author_email": "admin@asracademicresearch.com",
+      "action": "DOCUMENT_UPLOAD",
+      "details": "Uploaded d253bd7a8191f69a8724e9af24d83036.jpg to Cloudinary for ASR-2026-824",
+      "ip_address": null,
+      "created_at": "2026-12-17T08:27:35.578Z"
+    },
+    {
+      "id": 54,
+      "author_email": "admin@asracademicresearch.com",
+      "action": "DOCUMENT_UPLOAD",
+      "details": "Uploaded d06c35e87955f6b7ebffee54578e7799.jpg to Cloudinary for ASR-2026-824",
+      "ip_address": null,
+      "created_at": "2026-12-17T08:27:34.020Z"
+    },
+    {
+      "id": 53,
+      "author_email": "admin@asracademicresearch.com",
+      "action": "DOCUMENT_UPLOAD",
+      "details": "Uploaded d1b25c2a208fdd4c1c7ae02c0d9a017c.jpg to Cloudinary for ASR-2026-824",
+      "ip_address": null,
+      "created_at": "2026-12-17T08:27:32.368Z"
+    },
+    {
+      "id": 52,
+      "author_email": "admin@asracademicresearch.com",
+      "action": "BULK_EXCEL_IMPORT",
+      "details": "Imported 1 manuscripts with multi-author ledgers via Excel on ASR ManuTrack",
+      "ip_address": null,
+      "created_at": "2026-12-17T08:27:30.262Z"
+    },
+    {
+      "id": 51,
+      "author_email": "admin@asracademicresearch.com",
+      "action": "DOCUMENT_UPLOAD",
+      "details": "Uploaded 65a36a348dacbd76b4a59ba4e454a43f (1).jpg to Cloudinary for ASR-2026-990",
+      "ip_address": null,
+      "created_at": "2026-12-17T08:25:43.248Z"
+    },
+    {
+      "id": 50,
+      "author_email": "admin@asracademicresearch.com",
+      "action": "DOCUMENT_UPLOAD",
+      "details": "Uploaded 9f4d85805fd16a61b3ae9b46d9103cbb (1).jpg to Cloudinary for ASR-2026-990",
+      "ip_address": null,
+      "created_at": "2026-12-17T08:25:41.205Z"
+    },
+    {
+      "id": 49,
+      "author_email": "admin@asracademicresearch.com",
+      "action": "DOCUMENT_UPLOAD",
+      "details": "Uploaded 9d2de35854daec62fc63ecebf8beab95.jpg to Cloudinary for ASR-2026-990",
+      "ip_address": null,
+      "created_at": "2026-12-17T08:25:39.130Z"
+    },
+    {
+      "id": 48,
+      "author_email": "admin@asracademicresearch.com",
+      "action": "DOCUMENT_UPLOAD",
+      "details": "Uploaded 5ad1310e0bcde757fb9bd66171e5663c.jpg to Cloudinary for ASR-2026-990",
+      "ip_address": null,
+      "created_at": "2026-12-17T08:25:36.512Z"
+    },
+    {
+      "id": 47,
+      "author_email": "admin@asracademicresearch.com",
+      "action": "DOCUMENT_UPLOAD",
+      "details": "Uploaded 5a7c382306e2400b48acf6e72e997fb2.jpg to Cloudinary for ASR-2026-990",
+      "ip_address": null,
+      "created_at": "2026-12-17T08:25:34.503Z"
+    },
+    {
+      "id": 46,
+      "author_email": "admin@asracademicresearch.com",
+      "action": "DOCUMENT_UPLOAD",
+      "details": "Uploaded 3fea14120e6e9f472dac36c643eab23e.jpg to Cloudinary for ASR-2026-990",
+      "ip_address": null,
+      "created_at": "2026-12-17T08:25:32.039Z"
+    },
+    {
+      "id": 45,
+      "author_email": "admin@asracademicresearch.com",
+      "action": "BULK_EXCEL_IMPORT",
+      "details": "Imported 1 manuscripts with multi-author ledgers via Excel on ASR ManuTrack",
+      "ip_address": null,
+      "created_at": "2026-12-17T08:25:30.007Z"
+    },
+    {
+      "id": 44,
+      "author_email": "admin@asracademicresearch.com",
       "action": "PAYMENT_STATUS_UPDATED",
       "details": "Payment for invoice INV-ASR-2026-6915 updated: Paid ₹20000 of ₹20000.00 (Paid)",
       "ip_address": null,
@@ -2148,7 +2772,7 @@
     },
     {
       "id": 43,
-      "author_email": "asrpublicationteam@gmail.com",
+      "author_email": "admin@asracademicresearch.com",
       "action": "PAYMENT_STATUS_UPDATED",
       "details": "Payment for invoice INV-ASR-2026-6915 updated: Paid ₹20000 of ₹20000.00 (Paid)",
       "ip_address": null,
@@ -2156,7 +2780,7 @@
     },
     {
       "id": 42,
-      "author_email": "asrpublicationteam@gmail.com",
+      "author_email": "admin@asracademicresearch.com",
       "action": "PAYMENT_STATUS_UPDATED",
       "details": "Payment for invoice INV-ASR-2026-6915 updated: Paid ₹20000 of ₹20000.00 (Paid)",
       "ip_address": null,
@@ -2164,7 +2788,7 @@
     },
     {
       "id": 41,
-      "author_email": "asrpublicationteam@gmail.com",
+      "author_email": "admin@asracademicresearch.com",
       "action": "PAYMENT_STATUS_UPDATED",
       "details": "Payment for invoice INV-ASR-2026-6915 updated: Paid ₹20000 of ₹20000.00 (Paid)",
       "ip_address": null,
@@ -2172,7 +2796,7 @@
     },
     {
       "id": 40,
-      "author_email": "asrpublicationteam@gmail.com",
+      "author_email": "admin@asracademicresearch.com",
       "action": "DOCUMENT_UPLOAD",
       "details": "Uploaded WhatsApp Image 2026-11-09 at 10.28.39 AM.jpeg to Cloudinary for ASR-2026-290",
       "ip_address": null,
@@ -2180,7 +2804,7 @@
     },
     {
       "id": 39,
-      "author_email": "asrpublicationteam@gmail.com",
+      "author_email": "admin@asracademicresearch.com",
       "action": "DOCUMENT_UPLOAD",
       "details": "Uploaded WhatsApp Image 2026-11-08 at 3.10.52 PM.jpeg to Cloudinary for ASR-2026-290",
       "ip_address": null,
@@ -2188,7 +2812,7 @@
     },
     {
       "id": 38,
-      "author_email": "asrpublicationteam@gmail.com",
+      "author_email": "admin@asracademicresearch.com",
       "action": "DOCUMENT_UPLOAD",
       "details": "Uploaded WhatsApp Image 2026-10-13 at 1.49.48 PM.jpeg to Cloudinary for ASR-2026-290",
       "ip_address": null,
@@ -2196,7 +2820,7 @@
     },
     {
       "id": 37,
-      "author_email": "asrpublicationteam@gmail.com",
+      "author_email": "admin@asracademicresearch.com",
       "action": "BULK_EXCEL_IMPORT",
       "details": "Imported 1 manuscripts with multi-author ledgers via Excel on ASR ManuTrack",
       "ip_address": null,
@@ -2204,7 +2828,7 @@
     },
     {
       "id": 36,
-      "author_email": "asrpublicationteam@gmail.com",
+      "author_email": "admin@asracademicresearch.com",
       "action": "PAYMENT_STATUS_UPDATED",
       "details": "Payment for invoice INV-ASR-2026-4693 updated: Paid ₹25000 of ₹25000.00 (Paid)",
       "ip_address": null,
@@ -2212,7 +2836,7 @@
     },
     {
       "id": 35,
-      "author_email": "asrpublicationteam@gmail.com",
+      "author_email": "admin@asracademicresearch.com",
       "action": "PAYMENT_STATUS_UPDATED",
       "details": "Payment for invoice INV-ASR-2026-4693 updated: Paid ₹0 of ₹25000.00 (Pending)",
       "ip_address": null,
@@ -2220,7 +2844,7 @@
     },
     {
       "id": 34,
-      "author_email": "asrpublicationteam@gmail.com",
+      "author_email": "admin@asracademicresearch.com",
       "action": "PAYMENT_STATUS_UPDATED",
       "details": "Payment for invoice INV-ASR-2026-4693 updated: Paid ₹25000 of ₹25000.00 (Paid)",
       "ip_address": null,
@@ -2228,7 +2852,7 @@
     },
     {
       "id": 33,
-      "author_email": "asrpublicationteam@gmail.com",
+      "author_email": "admin@asracademicresearch.com",
       "action": "DOCUMENT_UPLOAD",
       "details": "Uploaded fslhelzbvghi0sghh8pv.png to Cloudinary for ASR-2026-128",
       "ip_address": null,
@@ -2236,7 +2860,7 @@
     },
     {
       "id": 32,
-      "author_email": "asrpublicationteam@gmail.com",
+      "author_email": "admin@asracademicresearch.com",
       "action": "BULK_EXCEL_IMPORT",
       "details": "Imported 1 manuscripts with multi-author ledgers via Excel on ASR ManuTrack",
       "ip_address": null,
@@ -2244,7 +2868,7 @@
     },
     {
       "id": 31,
-      "author_email": "asrpublicationteam@gmail.com",
+      "author_email": "admin@asracademicresearch.com",
       "action": "DOCUMENT_UPLOAD",
       "details": "Uploaded WhatsApp Image 2026-11-08 at 3.10.52 PM.jpeg to Cloudinary for ASR-2026-702",
       "ip_address": null,
@@ -2252,7 +2876,7 @@
     },
     {
       "id": 30,
-      "author_email": "asrpublicationteam@gmail.com",
+      "author_email": "admin@asracademicresearch.com",
       "action": "BULK_EXCEL_IMPORT",
       "details": "Imported 1 manuscripts with multi-author ledgers via Excel on ASR ManuTrack",
       "ip_address": null,
@@ -2260,7 +2884,7 @@
     },
     {
       "id": 29,
-      "author_email": "asrpublicationteam@gmail.com",
+      "author_email": "admin@asracademicresearch.com",
       "action": "DOCUMENT_UPLOAD",
       "details": "Uploaded fslhelzbvghi0sghh8pv.png to Cloudinary for ASR-2026-623",
       "ip_address": null,
@@ -2268,7 +2892,7 @@
     },
     {
       "id": 28,
-      "author_email": "asrpublicationteam@gmail.com",
+      "author_email": "admin@asracademicresearch.com",
       "action": "BULK_EXCEL_IMPORT",
       "details": "Imported 1 manuscripts with multi-author ledgers via Excel on ASR ManuTrack",
       "ip_address": null,
@@ -2276,7 +2900,7 @@
     },
     {
       "id": 27,
-      "author_email": "asrpublicationteam@gmail.com",
+      "author_email": "admin@asracademicresearch.com",
       "action": "DOCUMENT_UPLOAD",
       "details": "Uploaded 1788843758547-cropped.jpg to Cloudinary for ASR-2026-510",
       "ip_address": null,
@@ -2284,7 +2908,7 @@
     },
     {
       "id": 26,
-      "author_email": "asrpublicationteam@gmail.com",
+      "author_email": "admin@asracademicresearch.com",
       "action": "BULK_EXCEL_IMPORT",
       "details": "Imported 1 manuscripts with multi-author ledgers via Excel on ASR ManuTrack",
       "ip_address": null,
@@ -2292,7 +2916,7 @@
     },
     {
       "id": 25,
-      "author_email": "asrpublicationteam@gmail.com",
+      "author_email": "admin@asracademicresearch.com",
       "action": "DOCUMENT_UPLOAD",
       "details": "Uploaded PING-SAN Smart Grid Methodology Flowchart.png to Cloudinary for ASR-2026-198",
       "ip_address": null,
@@ -2300,7 +2924,7 @@
     },
     {
       "id": 24,
-      "author_email": "asrpublicationteam@gmail.com",
+      "author_email": "admin@asracademicresearch.com",
       "action": "BULK_EXCEL_IMPORT",
       "details": "Imported 1 manuscripts with multi-author ledgers via Excel on ASR ManuTrack",
       "ip_address": null,
@@ -2308,7 +2932,7 @@
     },
     {
       "id": 23,
-      "author_email": "asrpublicationteam@gmail.com",
+      "author_email": "admin@asracademicresearch.com",
       "action": "DOCUMENT_UPLOAD",
       "details": "Uploaded PING-SAN Smart Grid Methodology Flowchart.png to Cloudinary for ASR-2026-206",
       "ip_address": null,
@@ -2316,7 +2940,7 @@
     },
     {
       "id": 22,
-      "author_email": "asrpublicationteam@gmail.com",
+      "author_email": "admin@asracademicresearch.com",
       "action": "BULK_EXCEL_IMPORT",
       "details": "Imported 1 manuscripts with multi-author ledgers via Excel on ASR ManuTrack",
       "ip_address": null,
@@ -2324,7 +2948,7 @@
     },
     {
       "id": 21,
-      "author_email": "asrpublicationteam@gmail.com",
+      "author_email": "admin@asracademicresearch.com",
       "action": "PAYMENT_STATUS_UPDATED",
       "details": "Payment for invoice INV-ASR-2026-6251 updated: Paid ₹1000 of ₹1000.00 (Paid)",
       "ip_address": null,
@@ -2332,7 +2956,7 @@
     },
     {
       "id": 20,
-      "author_email": "asrpublicationteam@gmail.com",
+      "author_email": "admin@asracademicresearch.com",
       "action": "DOCUMENT_UPLOAD",
       "details": "Uploaded 1788843758547-cropped.jpg to Cloudinary for ASR-2026-909",
       "ip_address": null,
@@ -2340,7 +2964,7 @@
     },
     {
       "id": 19,
-      "author_email": "asrpublicationteam@gmail.com",
+      "author_email": "admin@asracademicresearch.com",
       "action": "DOCUMENT_UPLOAD",
       "details": "Uploaded 1788843758547-cropped.jpg to Cloudinary for ASR-2024-ENG-084",
       "ip_address": null,
@@ -2348,7 +2972,7 @@
     },
     {
       "id": 18,
-      "author_email": "asrpublicationteam@gmail.com",
+      "author_email": "admin@asracademicresearch.com",
       "action": "DOCUMENT_UPLOAD",
       "details": "Uploaded 1788843758547-cropped.jpg to Cloudinary for ASR-2026-455",
       "ip_address": null,
@@ -2356,7 +2980,7 @@
     },
     {
       "id": 17,
-      "author_email": "asrpublicationteam@gmail.com",
+      "author_email": "admin@asracademicresearch.com",
       "action": "BULK_EXCEL_IMPORT",
       "details": "Imported 2 manuscripts with multi-author ledgers via Excel on ASR ManuTrack",
       "ip_address": null,
@@ -2364,7 +2988,7 @@
     },
     {
       "id": 16,
-      "author_email": "asrpublicationteam@gmail.com",
+      "author_email": "admin@asracademicresearch.com",
       "action": "DOCUMENT_UPLOAD",
       "details": "Uploaded QrCode.jpeg to Cloudinary for ASR-2026-875",
       "ip_address": null,
@@ -2372,7 +2996,7 @@
     },
     {
       "id": 15,
-      "author_email": "asrpublicationteam@gmail.com",
+      "author_email": "admin@asracademicresearch.com",
       "action": "BULK_EXCEL_IMPORT",
       "details": "Imported 1 manuscripts with multi-author ledgers via Excel on ASR ManuTrack",
       "ip_address": null,
@@ -2380,7 +3004,7 @@
     },
     {
       "id": 14,
-      "author_email": "asrpublicationteam@gmail.com",
+      "author_email": "admin@asracademicresearch.com",
       "action": "DOCUMENT_UPLOAD",
       "details": "Uploaded First page (3).jpg to Cloudinary for ASR-2026-167",
       "ip_address": null,
@@ -2388,7 +3012,7 @@
     },
     {
       "id": 13,
-      "author_email": "asrpublicationteam@gmail.com",
+      "author_email": "admin@asracademicresearch.com",
       "action": "BULK_EXCEL_IMPORT",
       "details": "Imported 1 manuscripts with multi-author ledgers via Excel on ASR ManuTrack",
       "ip_address": null,
@@ -2396,7 +3020,7 @@
     },
     {
       "id": 12,
-      "author_email": "asrpublicationteam@gmail.com",
+      "author_email": "admin@asracademicresearch.com",
       "action": "DOCUMENT_UPLOAD",
       "details": "Uploaded Submitted page (3).jpg to Cloudinary for ASR-2026-313",
       "ip_address": null,
@@ -2404,7 +3028,7 @@
     },
     {
       "id": 11,
-      "author_email": "asrpublicationteam@gmail.com",
+      "author_email": "admin@asracademicresearch.com",
       "action": "BULK_EXCEL_IMPORT",
       "details": "Imported 3 manuscripts with multi-author ledgers via Excel on ASR ManuTrack",
       "ip_address": null,
@@ -2412,7 +3036,7 @@
     },
     {
       "id": 10,
-      "author_email": "asrpublicationteam@gmail.com",
+      "author_email": "admin@asracademicresearch.com",
       "action": "BULK_EXCEL_IMPORT",
       "details": "Imported 1 manuscripts with multi-author ledgers via Excel on ASR ManuTrack",
       "ip_address": null,
@@ -2420,7 +3044,7 @@
     },
     {
       "id": 9,
-      "author_email": "asrpublicationteam@gmail.com",
+      "author_email": "admin@asracademicresearch.com",
       "action": "BULK_EXCEL_IMPORT",
       "details": "Imported 3 manuscripts with multi-author ledgers via Excel on ASR ManuTrack",
       "ip_address": null,
@@ -2428,7 +3052,7 @@
     },
     {
       "id": 8,
-      "author_email": "asrpublicationteam@gmail.com",
+      "author_email": "admin@asracademicresearch.com",
       "action": "PAYMENT_STATUS_UPDATED",
       "details": "Payment for invoice INV-ASR-2024-0981 updated: Paid ₹28000 of ₹32000 (Partial)",
       "ip_address": null,
@@ -2436,15 +3060,15 @@
     },
     {
       "id": 7,
-      "author_email": "asrpublicationteam@gmail.com",
+      "author_email": "admin@asracademicresearch.com",
       "action": "PAPER_REGISTERED",
-      "details": "Registered ASR-2026-909 for author asrpublicationteam@gmail.com. Fee: ₹177000, Paid: ₹0",
+      "details": "Registered ASR-2026-909 for author admin@asracademicresearch.com. Fee: ₹177000, Paid: ₹0",
       "ip_address": null,
       "created_at": "2026-11-09T05:36:45.240Z"
     },
     {
       "id": 6,
-      "author_email": "asrpublicationteam@gmail.com",
+      "author_email": "admin@asracademicresearch.com",
       "action": "DOCUMENT_UPLOAD",
       "details": "Uploaded ASR Author Portal Feature Map-1.png to Cloudinary for ASR-2026-440",
       "ip_address": null,
@@ -2452,7 +3076,7 @@
     },
     {
       "id": 5,
-      "author_email": "asrpublicationteam@gmail.com",
+      "author_email": "admin@asracademicresearch.com",
       "action": "PAPER_REGISTERED",
       "details": "Registered ASR-2026-440 for author koujalagi.ashok@gmail.com. Fee: ₹76700, Paid: ₹0",
       "ip_address": null,
@@ -2460,7 +3084,7 @@
     },
     {
       "id": 4,
-      "author_email": "asrpublicationteam@gmail.com",
+      "author_email": "admin@asracademicresearch.com",
       "action": "DOCUMENT_UPLOAD",
       "details": "Uploaded hello to Cloudinary for ASR-2026-695",
       "ip_address": null,
@@ -2484,7 +3108,7 @@
     },
     {
       "id": 1,
-      "author_email": "asrpublicationteam@gmail.com",
+      "author_email": "admin@asracademicresearch.com",
       "action": "SYSTEM_BOOT",
       "details": "Admin user and editorial coordinators initialized successfully.",
       "ip_address": null,
